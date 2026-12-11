@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Event onset relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Stimulus flash / trigger category from upstream annotations or Trig channel (not documented upstream where raw trig_<code>)"
+  },
+  "value": {
+    "Description": "Raw integer trigger code recorded on the SynAmps2 Trig channel / annotations sidecar"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 1000 Hz"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Guttmann-Flury, Eva": {
+      "orcid": "0000-0002-8241-1713"
+    },
+    "Sheng, Xinjun": {},
+    "Zhu, Xiangyang": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18982867",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-04861-9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.7303/syn64005218",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001449",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001449",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Eye-BCI P300 Five-Letter Speller Dataset: 66-Channel Scalp EEG Subset",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "9.11 GB (64 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A BIDS-formatted subset of the Eye-BCI multimodal dataset containing 66-channel, 1,000 Hz scalp EEG recorded during a five-letter P300 visual speller paradigm. It includes 63 recordings from 31 healthy adult participants (about 13.73 hours, 15,000 annotated events), converted to BDF from the originating Synapse release. The dataset supports analysis of P300 brain-computer interface responses and ocular activity.",
+  "methods_description": "EEG was acquired with a Neuroscan Quik-Cap (65 channels) and a SynAmps2 amplifier at 1,000 Hz. The 66 channels were 62 scalp EEG, 2 mastoid (M1/M2), 1 horizontal EOG and 1 digital trigger channel, with a right-mastoid M1 reference. Recordings were stored as 24-bit BDF, and events were extracted from annotations and the trigger channel.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "P300"
+    },
+    {
+      "term": "speller"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Event-Related Potentials, P300",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
+    },
+    {
+      "term": "ocular activity"
+    }
+  ],
+  "source_hash": "d528ea0d37a9cdc4105cd0a3a67879042951be6a2f866e45d20ecfe318c345a6"
+}

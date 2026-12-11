@@ -1,0 +1,19 @@
+{
+  "TaskName": "p300speller5l",
+  "TaskDescription": "Five-letter P300 oddball row/column visual speller BCI paradigm (target vs. non-target grid flashes)",
+  "Manufacturer": "Neuroscan",
+  "ManufacturersModelName": "SynAmps2 (Quik-Cap 65-channel)",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "M1 (right mastoid)",
+  "EEGPlacementScheme": "10-10",
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 758.0,
+  "EEGChannelCount": 65,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1
+}

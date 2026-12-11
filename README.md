@@ -1,0 +1,22 @@
+# Eye-BCI P300 Five-Letter Speller Dataset: 66-Channel Scalp EEG Subset
+
+## Overview
+This BIDS `raw` electroencephalography (`EEG`) dataset contains the **66-channel 1,000 Hz `.bdf` scalp EEG subset** (**63** sessions/recordings across all **31** healthy adult participants, **13.73 hours** total header-measured duration, **15000** annotated stimulus/trigger events) for the **five-letter P300 visual speller** paradigm from the Eye-BCI multimodal dataset (Guttmann-Flury, Sheng, & Zhu, 2025, *Scientific Data*).
+
+- **Hardware & channels**: Neuroscan Quik-Cap 65-channel + SynAmps2 amplifier at `1,000 Hz` (`62` scalp EEG + `2` mastoid `M1`/`M2` + `1` horizontal EOG `HEO` + `1` digital trigger `Trig` = `66` channels; right-mastoid `M1` reference; `50 Hz` line frequency), stored in 24-bit `.bdf` format (converted from the originating CC0 Neuroscan CSV waveforms on Synapse `10.7303/syn64005218`).
+
+## Upstream Source Citation & Rights
+- **Upstream Zenodo title**: GuttmannFlury2025 — Eye-BCI multimodal dataset: P300 Speller (5-letter) (re-hosted from Synapse, EEG converted to BDF)
+- **Upstream creators**: Guttmann-Flury, Eva, Sheng, Xinjun, Zhu, Xiangyang
+- **Pinned dataset release**: DOI `10.5281/zenodo.18982867`, Version `1` (https://zenodo.org/records/18982867)
+- **Originating Synapse repository**: DOI `10.7303/syn64005218` (`CC0-1.0` public domain dedication)
+- **Primary publication**: Guttmann-Flury, E., Sheng, X., & Zhu, X. (2025). *Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms*. Scientific Data, 12, 587. https://doi.org/10.1038/s41597-025-04861-9
+- **License**: Creative Commons Zero v1.0 Universal (`CC0-1.0`)
+
+## What Was Converted vs. Omitted
+- **Converted**: All **63** 66-channel 1,000 Hz `.bdf` EEG recordings across all **31** participants (`sub-01` through `sub-31`, `ses-01`..`ses-03`, `task-p300speller5l`, `13.73 h`), `*_channels.tsv`, `*_eeg.json`, `*_events.tsv` (`15000` events extracted from `*_annotations.json` / `Trig` channel), `participants.tsv`, and 4-file regular-Git `derivatives/neuralreport/` QC summary. All 256-byte BDF headers were scrubbed to anonymized BIDS sentinels (`X X X X`, `Startdate X X X X`, `01.01.85`).
+- **Omitted**: Identifiable high-speed (~500 fps) ocular video recordings (`*_phantom.avi`), video pupil XMLs, Tobii CSVs, Excel session sheets, and E-Prime logs (.avi (63 files), .csv (126 files), .txt (63 files), .xlsx (63 files), .xml (63 files)) plus outer `S01.zip`..`S31.zip` containers, which remain available at `10.5281/zenodo.18982867` (https://zenodo.org/records/18982867).
+
+## Ethics Approval
+Verbatim from Guttmann-Flury, Sheng, & Zhu (2025, `10.1038/s41597-025-04861-9` / `10.7303/syn64005218`):
+> "This study was approved by the Institutional Review Board of Shanghai Jiao Tong University, Protocol No. (IRB HRP E2021216I), date of approval (March 4th, 2021) and enrolled 31 healthy volunteers (11 women, 20 men; mean age 29 ± 7), who provided written consent for anonymized data use."

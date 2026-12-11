@@ -1,0 +1,28 @@
+{
+  "Name": "Eye-BCI P300 Five-Letter Speller Dataset: 66-Channel Scalp EEG Subset",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Guttmann-Flury, Eva",
+    "Sheng, Xinjun",
+    "Zhu, Xiangyang"
+  ],
+  "HowToAcknowledge": "Please cite Guttmann-Flury, E., Sheng, X., & Zhu, X. (2025). Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms. Scientific Data, 12, 587 (https://doi.org/10.1038/s41597-025-04861-9), the originating Synapse release (https://doi.org/10.7303/syn64005218), and the Zenodo BDF release (https://doi.org/10.5281/zenodo.18982867).",
+  "EthicsApprovals": [
+    "This study was approved by the Institutional Review Board of Shanghai Jiao Tong University, Protocol No. (IRB HRP E2021216I), date of approval (March 4th, 2021) and enrolled 31 healthy volunteers (11 women, 20 men; mean age 29 ± 7), who provided written consent for anonymized data use."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-04861-9",
+    "https://doi.org/10.7303/syn64005218",
+    "https://zenodo.org/records/18982867"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.18982867",
+      "URL": "https://zenodo.org/records/18982867",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.0"
+}

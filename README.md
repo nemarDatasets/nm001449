@@ -1,4 +1,4 @@
-# Eye-BCI P300 Five-Letter Speller Dataset: 66-Channel Scalp EEG Subset
+# GuttmannFlury2025 — Eye-BCI multimodal dataset: P300 Speller (5-letter) (re-hosted from Synapse, EEG converted to BDF)
 
 ## Overview
 This BIDS `raw` electroencephalography (`EEG`) dataset contains the **66-channel 1,000 Hz `.bdf` scalp EEG subset** (**63** sessions/recordings across all **31** healthy adult participants, **13.73 hours** total header-measured duration, **15000** annotated stimulus/trigger events) for the **five-letter P300 visual speller** paradigm from the Eye-BCI multimodal dataset (Guttmann-Flury, Sheng, & Zhu, 2025, *Scientific Data*).
@@ -20,3 +20,7 @@ This BIDS `raw` electroencephalography (`EEG`) dataset contains the **66-channel
 ## Ethics Approval
 Verbatim from Guttmann-Flury, Sheng, & Zhu (2025, `10.1038/s41597-025-04861-9` / `10.7303/syn64005218`):
 > "This study was approved by the Institutional Review Board of Shanghai Jiao Tong University, Protocol No. (IRB HRP E2021216I), date of approval (March 4th, 2021) and enrolled 31 healthy volunteers (11 women, 20 men; mean age 29 ± 7), who provided written consent for anonymized data use."
+
+## Sampling Rate
+
+All 63 EEG recordings (.bdf) are sampled at 1000 Hz (67 channels).

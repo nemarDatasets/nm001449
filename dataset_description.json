@@ -1,5 +1,5 @@
 {
-  "Name": "Eye-BCI P300 Five-Letter Speller Dataset: 66-Channel Scalp EEG Subset",
+  "Name": "GuttmannFlury2025 — Eye-BCI multimodal dataset: P300 Speller (5-letter) (re-hosted from Synapse, EEG converted to BDF)",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",

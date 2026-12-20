@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "GuttmannFlury2025 — Eye-BCI multimodal dataset: P300 Speller (5-letter) (re-hosted from Synapse, EEG converted to BDF)",
-  "description": "A BIDS-formatted EEG dataset of 31 healthy adults performing a five-letter P300 visual speller task, drawn from the Eye-BCI multimodal dataset. It contains 63 recordings of 66-channel, 1,000 Hz scalp EEG (13.73 hours, 15,000 annotated events) converted to BDF from the originating Synapse release. The dataset supports research on brain-computer interfaces and ocular activity.",
-  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap and SynAmps2 amplifier at 1,000 Hz (62 scalp channels, 2 mastoid channels, 1 horizontal EOG channel, 1 trigger channel), with a right-mastoid M1 reference. Recordings were converted from Neuroscan CSV waveforms to 24-bit BDF, and events were extracted from annotations and the trigger channel.",
+  "description": "A BIDS-formatted EEG subset of the Eye-BCI multimodal dataset covering a five-letter visual P300 speller paradigm. It contains 63 recordings at 1000 Hz from 31 healthy adults, about 13.7 hours in total, with 15000 annotated stimulus/trigger events. The recordings were converted from the original Neuroscan CSV waveforms on Synapse to 24-bit BDF.",
+  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap (65 channels) and a SynAmps2 amplifier at 1000 Hz. The 67 BDF channels comprise 62 scalp EEG channels, 2 mastoid channels, 1 horizontal EOG channel, 1 trigger channel and a BDF annotations channel. The reference was the right mastoid (M1) and line frequency was 50 Hz. Events were extracted from the annotations and the Trig channel. BDF headers were anonymized.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,19 +18,26 @@
       "term": "EEG"
     },
     {
-      "term": "P300"
-    },
-    {
       "term": "P300 speller"
     },
     {
       "term": "brain-computer interface"
     },
     {
+      "term": "eye tracking"
+    },
+    {
       "term": "ocular activity"
     },
     {
-      "term": "eye tracking"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
   "related_identifiers": [
@@ -76,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "98363bd91f0dccd666a1f4a7aa666caa34eafa8bcc54730670b139a28cd637de"
+  "source_hash": "8171a482dfc13495142f208de6942fe0bac65a923b39bf723bb58fd63bf43691"
 }

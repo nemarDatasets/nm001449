@@ -1,2 +1,4 @@
-1.0.0 2026-12-11
-  - Curated BIDS 1.9.0 66-channel 1000 Hz BDF scalp EEG release from Zenodo 10.5281/zenodo.18982867 (S01.zip..S31.zip, CC0-1.0) with anonymized 256-byte BDF headers, extracted P300 flash/trigger events, verbatim Shanghai Jiao Tong University IRB approval (E2021216I), and regular-Git NeuralReport QC.
+1.0.1	2026-12-20
+	- Aligned dataset_description.json Name and README H1 with upstream Zenodo title, replaced abridged LICENSE with official CC0-1.0 legal code, and reconciled 1000 Hz sampling rate and 67-channel BDF count in README.md.
+1.0.0	2026-12-11
+	- Curated BIDS 1.9.0 1000 Hz BDF scalp EEG release from Zenodo 10.5281/zenodo.18982867 (S01.zip..S31.zip, CC0-1.0) with anonymized 256-byte BDF headers, extracted P300 flash/trigger events, verbatim Shanghai Jiao Tong University IRB approval (E2021216I), and regular-Git NeuralReport QC.

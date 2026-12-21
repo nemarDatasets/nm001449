@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-11T16:30:13+00:00",
   "dataset_id": "bids",
-  "dataset_title": "Eye-BCI P300 Five-Letter Speller Dataset: 66-Channel Scalp EEG Subset",
+  "dataset_title": "GuttmannFlury2025 — Eye-BCI multimodal dataset: P300 Speller (5-letter) (re-hosted from Synapse, EEG converted to BDF)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
@@ -16,11 +16,11 @@
     1000.0
   ],
   "channel_counts": {
-    "min": 66,
-    "max": 66,
-    "median": 66.0,
+    "min": 67,
+    "max": 67,
+    "median": 67.0,
     "unique": [
-      66
+      67
     ]
   },
   "bad_channel_fraction": 0.0,

@@ -3,7 +3,42 @@
 ## Overview
 This BIDS `raw` electroencephalography (`EEG`) dataset contains the **1000 Hz `.bdf` scalp EEG subset** (**63** sessions/recordings across all **31** healthy adult participants, **13.73 hours** total header-measured duration, **15000** annotated stimulus/trigger events) for the **five-letter P300 visual speller** paradigm from the Eye-BCI multimodal dataset (Guttmann-Flury, Sheng, & Zhu, 2025, *Scientific Data*).
 
-- **Hardware, sampling rate & channels**: Neuroscan Quik-Cap 65-channel + SynAmps2 amplifier sampled at `1000 Hz` (`67` total BDF channels in `*_channels.tsv`: `62` scalp EEG + `2` mastoid `M1`/`M2` + `1` horizontal EOG `HEO` + `1` digital trigger `Trig` = `66` physiological/trigger channels, plus `1` BDF+ `BDF Annotations` channel; right-mastoid `M1` reference; `50 Hz` line frequency), stored in 24-bit `.bdf` format (converted from the originating CC0 Neuroscan CSV waveforms on Synapse `10.7303/syn64005218`).
+- **Hardware, sampling rate & channels**: Neuroscan Quik-Cap 65-channel + SynAmps2 amplifier sampled at `1000 Hz`. Each recording has `67` channel rows: `64` EEG (`62` scalp electrodes + mastoid `M1`/`M2`), `1` EOG (`HEO`), `1` trigger (`Trig`), and `1` MISC `BDF Annotations` channel sampled at `16 Hz`; the sidecar counts are `EEGChannelCount: 64`, `EOGChannelCount: 1`, `TriggerChannelCount: 1`, and `MiscChannelCount: 1`. The right-mastoid `M1` is the reference and the line frequency is `50 Hz`. Data are stored in 24-bit `.bdf` format (converted from the originating CC0 Neuroscan CSV waveforms on Synapse `10.7303/syn64005218`).
+
+## Directory layout
+
+```text
+.
+├── dataset_description.json
+├── participants.tsv
+├── task-p300speller5l_events.json
+├── README.md
+├── CHANGES
+├── LICENSE
+├── .bidsignore
+├── .gitattributes
+├── .gitignore
+├── sub-01/ .. sub-31/
+│   └── ses-01/ (and, where present, ses-02/ and ses-03/)
+│       └── eeg/
+│           ├── *_channels.tsv
+│           ├── *_eeg.json
+│           ├── *_eeg.bdf
+│           └── *_events.tsv
+├── derivatives/
+│   └── neuralreport/
+│       ├── dataset_description.json
+│       ├── summary.json
+│       ├── README.md
+│       └── report.html
+└── .github/
+    └── workflows/
+        ├── bids-validation.yml
+        ├── pr-merge.yml
+        └── version-check.yml
+```
+
+There are 31 subject directories and 63 recording directories on disk. The session entries above are a compact representation of those real directories; no additional session or file paths are implied.
 
 ## Upstream Source Citation & Rights
 - **Upstream Zenodo title**: GuttmannFlury2025 — Eye-BCI multimodal dataset: P300 Speller (5-letter) (re-hosted from Synapse, EEG converted to BDF)

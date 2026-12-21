@@ -65,4 +65,4 @@ M1	EEG	uV	1000	good	Mastoid reference/scalp EEG electrode (M1)
 M2	EEG	uV	1000	good	Mastoid reference/scalp EEG electrode (M2)
 HEO	EOG	uV	1000	good	Electrooculography channel (HEO)
 Trig	TRIG	n/a	1000	good	Digital stimulus trigger channel
-BDF Annotations	EEG	uV	16	good	Scalp EEG electrode (BDF Annotations, Neuroscan Quik-Cap 65-ch)
+BDF Annotations	MISC	n/a	16	good	BDF+ status/annotation channel (16 Hz)

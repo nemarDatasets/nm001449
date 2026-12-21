@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Eye-BCI P300 Five-Letter Speller Dataset: 66-Channel Scalp EEG Subset`.
+Automated signal quality and feasibility summary for `GuttmannFlury2025 — Eye-BCI multimodal dataset: P300 Speller (5-letter) (re-hosted from Synapse, EEG converted to BDF)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
@@ -10,5 +10,5 @@ Automated signal quality and feasibility summary for `Eye-BCI P300 Five-Letter S
 - **Recordings Loaded**: 63 / 63
 - **Total Recording Duration**: 13.7256 hours
 - **Sampling Frequencies (Hz)**: 1000.0
-- **Channel Counts**: {'min': 66, 'max': 66, 'median': 66.0, 'unique': [66]}
+- **Channel Counts**: 67 per recording (`64` EEG + `1` EOG + `1` TRIG + `1` MISC `BDF Annotations`); `EEGChannelCount: 64`, `EOGChannelCount: 1`, `TriggerChannelCount: 1`, `MiscChannelCount: 1`.
 - **Bad Channel Fraction**: 0.0000

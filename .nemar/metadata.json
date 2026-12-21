@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "GuttmannFlury2025 — Eye-BCI multimodal dataset: P300 Speller (5-letter) (re-hosted from Synapse, EEG converted to BDF)",
-  "description": "A BIDS-formatted EEG subset of the Eye-BCI multimodal dataset covering a five-letter visual P300 speller paradigm. It contains 63 recordings at 1000 Hz from 31 healthy adults, about 13.7 hours in total, with 15000 annotated stimulus/trigger events. The recordings were converted from the original Neuroscan CSV waveforms on Synapse to 24-bit BDF.",
-  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap (65 channels) and a SynAmps2 amplifier at 1000 Hz. The 67 BDF channels comprise 62 scalp EEG channels, 2 mastoid channels, 1 horizontal EOG channel, 1 trigger channel and a BDF annotations channel. The reference was the right mastoid (M1) and line frequency was 50 Hz. Events were extracted from the annotations and the Trig channel. BDF headers were anonymized.",
+  "description": "A BIDS-formatted subset of the Eye-BCI multimodal dataset containing 1000 Hz scalp EEG recorded during a five-letter P300 visual speller task. It comprises 63 recordings from 31 healthy adult participants (about 13.7 hours, 15,000 annotated events). The EEG was converted from the original Neuroscan CSV waveforms on Synapse to BDF, and supports analysis of ocular activity and P300-based brain-computer interfaces.",
+  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap 65-channel cap and SynAmps2 amplifier at 1000 Hz. The 64 EEG channels (62 scalp electrodes plus M1/M2 mastoids), one horizontal EOG channel and a trigger channel were stored in 24-bit BDF, with the right mastoid M1 as reference and a 50 Hz line frequency. Participants performed a five-letter P300 visual speller paradigm, and events were extracted from the trigger channel and annotations.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,6 +18,9 @@
       "term": "EEG"
     },
     {
+      "term": "P300"
+    },
+    {
       "term": "P300 speller"
     },
     {
@@ -27,17 +30,12 @@
       "term": "eye tracking"
     },
     {
-      "term": "ocular activity"
+      "term": "electrooculography"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Event-Related Potentials, P300",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
     }
   ],
   "related_identifiers": [
@@ -83,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8171a482dfc13495142f208de6942fe0bac65a923b39bf723bb58fd63bf43691"
+  "source_hash": "4b13588fca1593fd4570e48c12790fc8ac143b96a8c46f1bbd7d6228ad23f695"
 }

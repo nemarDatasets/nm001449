@@ -1,3 +1,5 @@
+1.0.3	2026-12-21
+	- Removed internal infrastructure metadata from the NeuralReport summary and bumped the dataset patch version.
 1.0.2	2026-12-21
 	- Corrected all 63 BDF+ annotation channels to MISC, reconciled EEG/MISC channel counts, and aligned NeuralReport and README channel metadata.
 1.0.1	2026-12-20

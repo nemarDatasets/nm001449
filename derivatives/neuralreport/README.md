@@ -10,6 +10,7 @@ Automated signal quality and feasibility summary for `GuttmannFlury2025 — Eye-
 - **Recordings Loaded**: 63 / 63
 - **Total Recording Duration**: 13.7256 hours
 - **Sampling Frequencies (Hz)**: 1000.0
-- **Channel Counts**: 67 per recording (`64` EEG + `1` EOG + `1` TRIG + `1` MISC `BDF Annotations`); `EEGChannelCount: 64`, `EOGChannelCount: 1`, `TriggerChannelCount: 1`, `MiscChannelCount: 1`.
+- **Channel Counts**: `66` signal channels per recording as read by MNE-Python (`64` EEG + `1` EOG + `1` TRIG). MNE-Python does not return the `BDF Annotations` channel as a signal, so `*_channels.tsv` and the BDF headers list `67` channels.
 - **Bad Channel Fraction**: 0.0000
-- **Event count**: this report was generated on 2026-12-11, before the `*_events.tsv` files were rebuilt in dataset version 1.0.5. `n_events` in `summary.json` counts the earlier event tables. The BDF signals have not changed since, so the duration, channel and signal checks still apply.
+- **Event count**: `n_events` in `summary.json` (7721) covers only the report's light tier, which reads the first 3 subjects: 7714 rows of `*_events.tsv` plus 7 recordings. The full dataset has 69405 events.
+- **Signal check**: `report.html` shows the verdict "No signal check" because no evoked or decoding analysis was run; this report covers metadata, timelines and channels.

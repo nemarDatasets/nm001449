@@ -1,3 +1,5 @@
+1.0.6	2026-12-26
+	- Regenerated derivatives/neuralreport from the current recordings and the rebuilt event tables, and stated in its README what the channel and event counts cover.
 1.0.5	2026-12-26
 	- Rebuilt all 63 events.tsv files from the upstream cue logs (target cues, target and non-target flashes, breaks), replacing labels such as left_hand and right_hand that do not belong to the speller task.
 	- Documented the 50 Hz notch filter declared in the BDF headers in README.md and in SoftwareFilters, corrected the task description to the checkerboard paradigm, and warned about the annotations embedded in the BDF files.

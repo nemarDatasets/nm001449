@@ -1,19 +1,44 @@
 {
   "onset": {
-    "Description": "Event onset relative to recording start",
+    "Description": "Event onset relative to the start of the BDF recording, taken from the sample at which the upstream cue log changes to this cue",
     "Units": "s"
   },
   "duration": {
-    "Description": "Event duration",
+    "Description": "Time until the next cue in the upstream cue log (for sequence_start, the length of the first unhighlighted interval); the final goodbye event is cut at the end of the BDF recording",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Stimulus flash / trigger category from upstream annotations or Trig channel (not documented upstream where raw trig_<code>)"
+    "Description": "Screen event of the five-letter P300 speller, derived from the upstream Cues log",
+    "Levels": {
+      "welcome": "Greeting and instruction screens before the first trial (upstream cue Welcome)",
+      "target_cue": "Target letter of the trial is indicated to the participant (upstream cue 'Letter <symbol> in <word>')",
+      "blank_screen": "Short blank screen between the target cue and the flashing sequence (upstream cue Break)",
+      "sequence_start": "Start of the flashing sequence of the trial, before the first group is highlighted (upstream cue Seq<number>)",
+      "flash_target": "A group of six symbols that contains the target symbol is highlighted",
+      "flash_nontarget": "A group of six symbols that does not contain the target symbol is highlighted",
+      "random_break": "Random-length rest between trials (upstream cue Random)",
+      "goodbye": "Closing screen after the last trial (upstream cue Goodbye)"
+    }
   },
   "value": {
-    "Description": "Raw integer trigger code recorded on the SynAmps2 Trig channel / annotations sidecar"
+    "Description": "Non-zero code on the BDF Trig channel at this sample, which equals the trial number. The deposited Trig channel carries codes for trials 1 to 40 only; n/a where there is no code"
   },
   "sample": {
     "Description": "Zero-based sample index at 1000 Hz"
+  },
+  "trial": {
+    "Description": "Trial number within the recording (1 to 50); n/a for welcome and goodbye"
+  },
+  "target_symbol": {
+    "Description": "Symbol the participant was asked to attend; the underscore stands for the hyphen-minus symbol, as in the upstream log; n/a where the cue was not logged"
+  },
+  "word": {
+    "Description": "Word being spelled, as logged upstream (13_59 is the item 13-59 of the paper); n/a where the upstream log gives no word"
+  },
+  "sequence": {
+    "Description": "Number of the flashing sequence, as logged upstream"
+  },
+  "flashed_symbols": {
+    "Description": "The six symbols highlighted together, separated by spaces; n/a for events that are not flashes"
   }
 }

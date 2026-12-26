@@ -1,241 +1,1103 @@
-onset	duration	trial_type	value	sample
-37.187	2	fixation	n/a	37187
-39.187	4	left_hand	n/a	39187
-43.187	3.9	rest	n/a	43187
-43.353	2	fixation	n/a	43353
-45.353	4	left_hand	n/a	45353
-49.353	3.7	rest	n/a	49353
-51.954	2	fixation	n/a	51954
-53.954	4	right_hand	n/a	53954
-57.954	2.6	rest	n/a	57954
-58.103	2	fixation	n/a	58103
-60.103	4	right_hand	n/a	60103
-64.103	3.8	rest	n/a	64103
-66.486	2	fixation	n/a	66486
-68.486	4	event_3	n/a	68486
-72.486	2.7	rest	n/a	72486
-72.637	2	fixation	n/a	72637
-74.637	4	event_3	n/a	74637
-78.637	4	rest	n/a	78637
-79.836	2	fixation	n/a	79836
-81.836	4	event_4	n/a	81836
-85.836	3.9	rest	n/a	85836
-85.986	2	fixation	n/a	85986
-87.986	4	event_4	n/a	87986
-91.986	2.6	rest	n/a	91986
-94.486	2	fixation	n/a	94486
-96.486	4	event_5	n/a	96486
-100.486	3.1	rest	n/a	100486
-100.67	2	fixation	n/a	100670
-102.67	4	event_5	n/a	102670
-106.67	4	rest	n/a	106670
-107.986	2	fixation	n/a	107986
-109.986	4	event_6	n/a	109986
-113.986	3.4	rest	n/a	113986
-114.135	2	fixation	n/a	114135
-116.135	4	event_6	n/a	116135
-120.135	3.5	rest	n/a	120135
-122.852	2	fixation	n/a	122852
-124.852	4	event_7	n/a	124852
-128.852	2.8	rest	n/a	128852
-129.002	2	fixation	n/a	129002
-131.002	4	event_7	n/a	131002
-135.002	3.1	rest	n/a	135002
-137.585	2	fixation	n/a	137585
-139.585	4	event_8	n/a	139585
-143.585	3.3	rest	n/a	143585
-143.736	2	fixation	n/a	143736
-145.736	4	event_8	n/a	145736
-149.736	3.5	rest	n/a	149736
-150.936	2	fixation	n/a	150936
-152.936	4	event_9	n/a	152936
-156.936	2.6	rest	n/a	156936
-157.101	2	fixation	n/a	157101
-159.101	4	event_9	n/a	159101
-163.101	3.6	rest	n/a	163101
-164.835	2	fixation	n/a	164835
-166.835	4	event_10	n/a	166835
-170.835	3.6	rest	n/a	170835
-170.985	2	fixation	n/a	170985
-172.985	4	event_10	n/a	172985
-176.985	2.9	rest	n/a	176985
-179.701	2	fixation	n/a	179701
-181.701	4	event_11	n/a	181701
-185.701	2.6	rest	n/a	185701
-185.868	2	fixation	n/a	185868
-187.868	4	event_11	n/a	187868
-191.868	2.7	rest	n/a	191868
-193.935	2	fixation	n/a	193935
-195.935	4	event_12	n/a	195935
-199.935	2.6	rest	n/a	199935
-200.084	2	fixation	n/a	200084
-202.084	4	event_12	n/a	202084
-206.084	3.4	rest	n/a	206084
-208.251	2	fixation	n/a	208251
-210.251	4	event_13	n/a	210251
-214.251	2.9	rest	n/a	214251
-214.418	2	fixation	n/a	214418
-216.418	4	event_13	n/a	216418
-220.418	3.5	rest	n/a	220418
-221.834	2	fixation	n/a	221834
-223.834	4	event_14	n/a	223834
-227.834	2.8	rest	n/a	227834
-228	2	fixation	n/a	228000
-230	4	event_14	n/a	230000
-234	3.8	rest	n/a	234000
-235.734	2	fixation	n/a	235734
-237.734	4	event_15	n/a	237734
-241.734	3.2	rest	n/a	241734
-241.884	2	fixation	n/a	241884
-243.884	4	event_15	n/a	243884
-247.884	3.6	rest	n/a	247884
-249.834	2	fixation	n/a	249834
-251.834	4	event_16	n/a	251834
-255.834	3.5	rest	n/a	255834
-255.984	2	fixation	n/a	255984
-257.984	4	event_16	n/a	257984
-261.984	3.6	rest	n/a	261984
-264.15	2	fixation	n/a	264150
-266.15	4	event_17	n/a	266150
-270.15	3.1	rest	n/a	270150
-270.299	2	fixation	n/a	270299
-272.299	4	event_17	n/a	272299
-276.299	2.8	rest	n/a	276299
-277.5	2	fixation	n/a	277500
-279.5	4	event_18	n/a	279500
-283.5	3.4	rest	n/a	283500
-283.65	2	fixation	n/a	283650
-285.65	4	event_18	n/a	285650
-289.65	3.8	rest	n/a	289650
-291.95	2	fixation	n/a	291950
-293.95	4	event_19	n/a	293950
-297.95	3.8	rest	n/a	297950
-298.1	2	fixation	n/a	298100
-300.1	4	event_19	n/a	300100
-304.1	2.7	rest	n/a	304100
-306.383	2	fixation	n/a	306383
-308.383	4	event_20	n/a	308383
-312.383	3.6	rest	n/a	312383
-312.55	2	fixation	n/a	312550
-314.55	4	event_20	n/a	314550
-318.55	2.7	rest	n/a	318550
-320.083	2	fixation	n/a	320083
-322.083	4	event_21	n/a	322083
-326.083	2.9	rest	n/a	326083
-326.232	2	fixation	n/a	326232
-328.232	4	event_21	n/a	328232
-332.232	3.6	rest	n/a	332232
-333.432	2	fixation	n/a	333432
-335.432	4	event_22	n/a	335432
-339.432	2.6	rest	n/a	339432
-339.583	2	fixation	n/a	339583
-341.583	4	event_22	n/a	341583
-345.583	3.3	rest	n/a	345583
-346.899	2	fixation	n/a	346899
-348.899	4	event_23	n/a	348899
-352.899	3.8	rest	n/a	352899
-353.048	2	fixation	n/a	353048
-355.048	4	event_23	n/a	355048
-359.048	3.6	rest	n/a	359048
-360.249	2	fixation	n/a	360249
-362.249	4	event_24	n/a	362249
-366.249	3.8	rest	n/a	366249
-366.398	2	fixation	n/a	366398
-368.398	4	event_24	n/a	368398
-372.398	3.7	rest	n/a	372398
-374.465	2	fixation	n/a	374465
-376.465	4	event_25	n/a	376465
-380.465	3.5	rest	n/a	380465
-380.615	2	fixation	n/a	380615
-382.615	4	event_25	n/a	382615
-386.615	3.2	rest	n/a	386615
-388.148	2	fixation	n/a	388148
-390.148	4	event_26	n/a	390148
-394.148	1	rest	n/a	394148
-394.298	2	fixation	n/a	394298
-396.298	4	event_26	n/a	396298
-400.298	1	rest	n/a	400298
-402.465	2	fixation	n/a	402465
-404.465	4	event_27	n/a	404465
-408.465	1	rest	n/a	408465
-408.614	2	fixation	n/a	408614
-410.614	4	event_27	n/a	410614
-414.614	1	rest	n/a	414614
-416.031	2	fixation	n/a	416031
-418.031	4	event_28	n/a	418031
-422.031	1	rest	n/a	422031
-422.181	2	fixation	n/a	422181
-424.181	4	event_28	n/a	424181
-428.181	1	rest	n/a	428181
-430.681	2	fixation	n/a	430681
-432.681	4	event_29	n/a	432681
-436.681	1	rest	n/a	436681
-436.847	2	fixation	n/a	436847
-438.847	4	event_29	n/a	438847
-442.847	1	rest	n/a	442847
-444.697	2	fixation	n/a	444697
-446.697	4	event_30	n/a	446697
-450.697	1	rest	n/a	450697
-450.847	2	fixation	n/a	450847
-452.847	4	event_30	n/a	452847
-456.847	1	rest	n/a	456847
-459.114	2	fixation	n/a	459114
-461.114	4	event_31	n/a	461114
-465.114	1	rest	n/a	465114
-465.263	2	fixation	n/a	465263
-467.263	4	event_31	n/a	467263
-471.263	1	rest	n/a	471263
-473.447	2	fixation	n/a	473447
-475.447	4	event_32	n/a	475447
-479.447	1	rest	n/a	479447
-479.597	2	fixation	n/a	479597
-481.597	4	event_32	n/a	481597
-485.597	1	rest	n/a	485597
-487.897	2	fixation	n/a	487897
-489.897	4	event_33	n/a	489897
-493.897	1	rest	n/a	493897
-494.047	2	fixation	n/a	494047
-496.047	4	event_33	n/a	496047
-500.047	1	rest	n/a	500047
-501.796	2	fixation	n/a	501796
-503.796	4	event_34	n/a	503796
-507.796	1	rest	n/a	507796
-507.946	2	fixation	n/a	507946
-509.946	4	event_34	n/a	509946
-513.946	1	rest	n/a	513946
-515.363	2	fixation	n/a	515363
-517.363	4	event_35	n/a	517363
-521.363	1	rest	n/a	521363
-521.513	2	fixation	n/a	521513
-523.513	4	event_35	n/a	523513
-527.513	1	rest	n/a	527513
-529.579	2	fixation	n/a	529579
-531.579	4	event_36	n/a	531579
-535.579	1	rest	n/a	535579
-535.729	2	fixation	n/a	535729
-537.729	4	event_36	n/a	537729
-541.729	1	rest	n/a	541729
-544.229	2	fixation	n/a	544229
-546.229	4	event_37	n/a	546229
-550.229	1	rest	n/a	550229
-550.379	2	fixation	n/a	550379
-552.379	4	event_37	n/a	552379
-556.379	1	rest	n/a	556379
-558.879	2	fixation	n/a	558879
-560.879	4	event_38	n/a	560879
-564.879	1	rest	n/a	564879
-565.029	2	fixation	n/a	565029
-567.029	4	event_38	n/a	567029
-571.029	1	rest	n/a	571029
-572.345	2	fixation	n/a	572345
-574.345	4	event_39	n/a	574345
-578.345	1	rest	n/a	578345
-578.496	2	fixation	n/a	578496
-580.496	4	event_39	n/a	580496
-584.496	1	rest	n/a	584496
-586.779	2	fixation	n/a	586779
-588.779	4	event_40	n/a	588779
-592.779	1	rest	n/a	592779
-592.928	2	fixation	n/a	592928
-594.928	4	event_40	n/a	594928
-598.928	1	rest	n/a	598928
+onset	duration	trial_type	value	sample	trial	target_symbol	word	sequence	flashed_symbols
+7.022	32.165	welcome	n/a	7022	n/a	n/a	n/a	n/a	n/a
+39.187	1.100	target_cue	1	39187	1	B	BLACK	n/a	n/a
+40.287	5.066	blank_screen	n/a	40287	1	B	BLACK	n/a	n/a
+45.353	0.136	sequence_start	1	45353	1	B	BLACK	24	n/a
+45.489	0.109	flash_nontarget	n/a	45489	1	B	BLACK	24	F M W Y 6 _
+45.708	0.110	flash_target	n/a	45708	1	B	BLACK	24	B D L O X 3
+45.927	0.109	flash_nontarget	n/a	45927	1	B	BLACK	24	G I P R S Z
+46.145	0.110	flash_nontarget	n/a	46145	1	B	BLACK	24	C J Q T 4 9
+46.365	0.111	flash_nontarget	n/a	46365	1	B	BLACK	24	A H K U 2 7
+46.586	0.110	flash_nontarget	n/a	46586	1	B	BLACK	24	E N V 1 5 8
+46.916	0.109	flash_nontarget	n/a	46916	1	B	BLACK	24	L N S W 2 4
+47.135	0.109	flash_nontarget	n/a	47135	1	B	BLACK	24	A C E Q Y 8
+47.353	0.109	flash_nontarget	n/a	47353	1	B	BLACK	24	F I V 1 3 _
+47.571	0.110	flash_target	n/a	47571	1	B	BLACK	24	B D G P Z 5
+47.790	0.110	flash_nontarget	n/a	47790	1	B	BLACK	24	H J O T X 6
+48.009	0.109	flash_nontarget	n/a	48009	1	B	BLACK	24	K M R U 7 9
+48.337	0.109	flash_target	n/a	48337	1	B	BLACK	24	B E Z 2 5 _
+48.555	0.110	flash_nontarget	n/a	48555	1	B	BLACK	24	A M P 4 7 9
+48.775	0.109	flash_nontarget	n/a	48775	1	B	BLACK	24	C J L O T 3
+48.993	0.110	flash_nontarget	n/a	48993	1	B	BLACK	24	F Q S X 1 6
+49.212	0.110	flash_nontarget	n/a	49212	1	B	BLACK	24	D H R V Y 8
+49.431	0.109	flash_nontarget	n/a	49431	1	B	BLACK	24	G I K N U W
+49.670	4.284	random_break	n/a	49670	1	B	BLACK	n/a	n/a
+53.954	1.099	target_cue	2	53954	2	L	BLACK	n/a	n/a
+55.053	5.050	blank_screen	n/a	55053	2	L	BLACK	n/a	n/a
+60.103	0.136	sequence_start	2	60103	2	L	BLACK	5	n/a
+60.239	0.109	flash_nontarget	n/a	60239	2	L	BLACK	5	C O T 3 7 _
+60.458	0.109	flash_nontarget	n/a	60458	2	L	BLACK	5	F R V Y 6 9
+60.677	0.109	flash_nontarget	n/a	60677	2	L	BLACK	5	A E J W 2 5
+60.896	0.109	flash_target	n/a	60896	2	L	BLACK	5	I L Q S U 8
+61.115	0.110	flash_nontarget	n/a	61115	2	L	BLACK	5	D H M P X Z
+61.334	0.109	flash_nontarget	n/a	61334	2	L	BLACK	5	B G K N 1 4
+61.663	0.109	flash_nontarget	n/a	61663	2	L	BLACK	5	E G P T 6 9
+61.882	0.109	flash_nontarget	n/a	61882	2	L	BLACK	5	D I Z 2 4 7
+62.100	0.110	flash_nontarget	n/a	62100	2	L	BLACK	5	C R S U W 5
+62.319	0.110	flash_nontarget	n/a	62319	2	L	BLACK	5	F H O Q V 1
+62.539	0.110	flash_target	n/a	62539	2	L	BLACK	5	A J L N X 3
+62.758	0.110	flash_nontarget	n/a	62758	2	L	BLACK	5	B K M Y 8 _
+63.088	0.109	flash_nontarget	n/a	63088	2	L	BLACK	5	A K M O 7 _
+63.306	0.110	flash_nontarget	n/a	63306	2	L	BLACK	5	B D Y 1 3 8
+63.525	0.110	flash_nontarget	n/a	63525	2	L	BLACK	5	G P T 2 4 5
+63.745	0.109	flash_nontarget	n/a	63745	2	L	BLACK	5	F H Q V X Z
+63.964	0.109	flash_target	n/a	63964	2	L	BLACK	5	I L N S W 9
+64.182	0.109	flash_nontarget	n/a	64182	2	L	BLACK	5	C E J R U 6
+64.420	4.066	random_break	n/a	64420	2	L	BLACK	n/a	n/a
+68.486	1.100	target_cue	3	68486	3	A	BLACK	n/a	n/a
+69.586	5.051	blank_screen	n/a	69586	3	A	BLACK	n/a	n/a
+74.637	0.135	sequence_start	3	74637	3	A	BLACK	30	n/a
+74.772	0.110	flash_nontarget	n/a	74772	3	A	BLACK	30	B D F G S 3
+74.991	0.111	flash_nontarget	n/a	74991	3	A	BLACK	30	J L Q U Y 2
+75.211	0.109	flash_target	n/a	75211	3	A	BLACK	30	A C Z 5 7 9
+75.430	0.109	flash_nontarget	n/a	75430	3	A	BLACK	30	K M O T X 1
+75.648	0.109	flash_nontarget	n/a	75648	3	A	BLACK	30	E H P W 4 8
+75.867	0.109	flash_nontarget	n/a	75867	3	A	BLACK	30	I N R V 6 _
+76.195	0.109	flash_nontarget	n/a	76195	3	A	BLACK	30	D G P T 1 8
+76.413	0.110	flash_nontarget	n/a	76413	3	A	BLACK	30	L S U W 2 _
+76.632	0.110	flash_nontarget	n/a	76632	3	A	BLACK	30	I N R Y 3 7
+76.852	0.109	flash_nontarget	n/a	76852	3	A	BLACK	30	F H J Z 4 5
+77.070	0.110	flash_nontarget	n/a	77070	3	A	BLACK	30	B K O V X 6
+77.289	0.110	flash_target	n/a	77289	3	A	BLACK	30	A C E M Q 9
+77.618	0.109	flash_nontarget	n/a	77618	3	A	BLACK	30	N Q S U Z 5
+77.836	0.110	flash_nontarget	n/a	77836	3	A	BLACK	30	B E R 1 3 _
+78.056	0.109	flash_nontarget	n/a	78056	3	A	BLACK	30	C G L V Y 7
+78.275	0.109	flash_nontarget	n/a	78275	3	A	BLACK	30	F I P W 4 8
+78.494	0.109	flash_nontarget	n/a	78494	3	A	BLACK	30	D K M X 2 6
+78.713	0.109	flash_target	n/a	78713	3	A	BLACK	30	A H J O T 9
+78.953	2.883	random_break	n/a	78953	3	A	BLACK	n/a	n/a
+81.836	1.100	target_cue	4	81836	4	C	BLACK	n/a	n/a
+82.936	5.050	blank_screen	n/a	82936	4	C	BLACK	n/a	n/a
+87.986	0.135	sequence_start	4	87986	4	C	BLACK	4	n/a
+88.121	0.110	flash_nontarget	n/a	88121	4	C	BLACK	4	A D T V 4 8
+88.340	0.109	flash_nontarget	n/a	88340	4	C	BLACK	4	N P R W Z _
+88.558	0.109	flash_nontarget	n/a	88558	4	C	BLACK	4	E H M O X 1
+88.777	0.109	flash_nontarget	n/a	88777	4	C	BLACK	4	B F G I K S
+88.996	0.109	flash_target	n/a	88996	4	C	BLACK	4	C Q U Y 3 6
+89.214	0.110	flash_nontarget	n/a	89214	4	C	BLACK	4	J L 2 5 7 9
+89.543	0.109	flash_target	n/a	89543	4	C	BLACK	4	C F G J R 6
+89.762	0.109	flash_nontarget	n/a	89762	4	C	BLACK	4	B I M P T 5
+89.980	0.110	flash_nontarget	n/a	89980	4	C	BLACK	4	L S U W 8 _
+90.199	0.109	flash_nontarget	n/a	90199	4	C	BLACK	4	A D H K O X
+90.418	0.110	flash_nontarget	n/a	90418	4	C	BLACK	4	E Q V Y 1 3
+90.637	0.110	flash_nontarget	n/a	90637	4	C	BLACK	4	N Z 2 4 7 9
+90.967	0.109	flash_nontarget	n/a	90967	4	C	BLACK	4	A K N P R W
+91.186	0.109	flash_nontarget	n/a	91186	4	C	BLACK	4	B L O Q T 4
+91.405	0.109	flash_nontarget	n/a	91405	4	C	BLACK	4	J M U Z 3 5
+91.623	0.110	flash_nontarget	n/a	91623	4	C	BLACK	4	D G I X Y 9
+91.843	0.109	flash_nontarget	n/a	91843	4	C	BLACK	4	E H S 2 7 _
+92.062	0.109	flash_target	n/a	92062	4	C	BLACK	4	C F V 1 6 8
+92.303	4.183	random_break	n/a	92303	4	C	BLACK	n/a	n/a
+96.486	1.100	target_cue	5	96486	5	K	BLACK	n/a	n/a
+97.586	5.084	blank_screen	n/a	97586	5	K	BLACK	n/a	n/a
+102.670	0.135	sequence_start	5	102670	5	K	BLACK	20	n/a
+102.805	0.110	flash_target	n/a	102805	5	K	BLACK	20	A C K N 3 7
+103.024	0.110	flash_nontarget	n/a	103024	5	K	BLACK	20	B D F G I Y
+103.243	0.109	flash_nontarget	n/a	103243	5	K	BLACK	20	H M P T X 1
+103.462	0.109	flash_nontarget	n/a	103462	5	K	BLACK	20	E J Q V Z _
+103.681	0.109	flash_nontarget	n/a	103681	5	K	BLACK	20	L O S 4 5 8
+103.899	0.110	flash_nontarget	n/a	103899	5	K	BLACK	20	R U W 2 6 9
+104.228	0.109	flash_target	n/a	104228	5	K	BLACK	20	K O W 5 7 9
+104.446	0.109	flash_nontarget	n/a	104446	5	K	BLACK	20	A C M Q 4 6
+104.665	0.110	flash_nontarget	n/a	104665	5	K	BLACK	20	D H T V X 3
+104.884	0.110	flash_nontarget	n/a	104884	5	K	BLACK	20	B L P S 1 8
+105.103	0.110	flash_nontarget	n/a	105103	5	K	BLACK	20	F J U Z 2 _
+105.322	0.110	flash_nontarget	n/a	105322	5	K	BLACK	20	E G I N R Y
+105.652	0.110	flash_target	n/a	105652	5	K	BLACK	20	C K U Z 3 _
+105.872	0.111	flash_nontarget	n/a	105872	5	K	BLACK	20	G I W 1 5 9
+106.092	0.110	flash_nontarget	n/a	106092	5	K	BLACK	20	J O R V Y 4
+106.312	0.109	flash_nontarget	n/a	106312	5	K	BLACK	20	B L N Q S 2
+106.532	0.109	flash_nontarget	n/a	106532	5	K	BLACK	20	E H M T 6 8
+106.751	0.110	flash_nontarget	n/a	106751	5	K	BLACK	20	A D F P X 7
+106.986	3.000	random_break	n/a	106986	5	K	BLACK	n/a	n/a
+109.986	1.100	target_cue	6	109986	6	E	EQUAL	n/a	n/a
+111.086	5.049	blank_screen	n/a	111086	6	E	EQUAL	n/a	n/a
+116.135	0.136	sequence_start	6	116135	6	E	EQUAL	36	n/a
+116.271	0.111	flash_nontarget	n/a	116271	6	E	EQUAL	36	B V Z 3 5 _
+116.491	0.109	flash_nontarget	n/a	116491	6	E	EQUAL	36	G K P U 6 9
+116.710	0.109	flash_nontarget	n/a	116710	6	E	EQUAL	36	D H R T Y 8
+116.929	0.109	flash_target	n/a	116929	6	E	EQUAL	36	E I L M W 1
+117.148	0.109	flash_nontarget	n/a	117148	6	E	EQUAL	36	A J N 2 4 7
+117.366	0.110	flash_nontarget	n/a	117366	6	E	EQUAL	36	C F O Q S X
+117.695	0.110	flash_nontarget	n/a	117695	6	E	EQUAL	36	C H T 1 6 8
+117.914	0.110	flash_nontarget	n/a	117914	6	E	EQUAL	36	G I K N R Z
+118.133	0.109	flash_nontarget	n/a	118133	6	E	EQUAL	36	D L O W Y 7
+118.352	0.110	flash_target	n/a	118352	6	E	EQUAL	36	B E J Q V 4
+118.571	0.110	flash_nontarget	n/a	118571	6	E	EQUAL	36	A F P S 2 9
+118.790	0.110	flash_nontarget	n/a	118790	6	E	EQUAL	36	M U X 3 5 _
+119.119	0.110	flash_target	n/a	119119	6	E	EQUAL	36	E J N W Y 9
+119.339	0.110	flash_nontarget	n/a	119339	6	E	EQUAL	36	B L Q S 8 _
+119.558	0.110	flash_nontarget	n/a	119558	6	E	EQUAL	36	A C H K O 2
+119.778	0.109	flash_nontarget	n/a	119778	6	E	EQUAL	36	F R T 1 4 5
+119.997	0.110	flash_nontarget	n/a	119997	6	E	EQUAL	36	D I M P U 6
+120.216	0.110	flash_nontarget	n/a	120216	6	E	EQUAL	36	G V X Z 3 7
+120.452	4.400	random_break	n/a	120452	6	E	EQUAL	n/a	n/a
+124.852	1.100	target_cue	7	124852	7	Q	EQUAL	n/a	n/a
+125.952	5.050	blank_screen	n/a	125952	7	Q	EQUAL	n/a	n/a
+131.002	0.135	sequence_start	7	131002	7	Q	EQUAL	23	n/a
+131.137	0.110	flash_nontarget	n/a	131137	7	Q	EQUAL	23	K T V X 3 8
+131.356	0.110	flash_nontarget	n/a	131356	7	Q	EQUAL	23	A C E R S 4
+131.576	0.111	flash_nontarget	n/a	131576	7	Q	EQUAL	23	D H L U Y 7
+131.796	0.109	flash_nontarget	n/a	131796	7	Q	EQUAL	23	B F J N W 2
+132.015	0.109	flash_target	n/a	132015	7	Q	EQUAL	23	G O Q Z 5 9
+132.234	0.110	flash_nontarget	n/a	132234	7	Q	EQUAL	23	I M P 1 6 _
+132.564	0.110	flash_nontarget	n/a	132564	7	Q	EQUAL	23	A P R S W Z
+132.783	0.110	flash_nontarget	n/a	132783	7	Q	EQUAL	23	B F G I K N
+133.002	0.110	flash_nontarget	n/a	133002	7	Q	EQUAL	23	H J L 3 5 7
+133.222	0.110	flash_target	n/a	133222	7	Q	EQUAL	23	E Q U X 2 9
+133.441	0.109	flash_nontarget	n/a	133441	7	Q	EQUAL	23	C M O Y 1 _
+133.661	0.110	flash_nontarget	n/a	133661	7	Q	EQUAL	23	D T V 4 6 8
+133.990	0.110	flash_nontarget	n/a	133990	7	Q	EQUAL	23	P R S U W 2
+134.210	0.109	flash_target	n/a	134210	7	Q	EQUAL	23	H Q 3 6 8 _
+134.429	0.111	flash_nontarget	n/a	134429	7	Q	EQUAL	23	A L M T 1 4
+134.650	0.110	flash_nontarget	n/a	134650	7	Q	EQUAL	23	D I N V X 5
+134.869	0.110	flash_nontarget	n/a	134869	7	Q	EQUAL	23	B E G J O Y
+135.088	0.110	flash_nontarget	n/a	135088	7	Q	EQUAL	23	C F K Z 7 9
+135.319	4.266	random_break	n/a	135319	7	Q	EQUAL	n/a	n/a
+139.585	1.100	target_cue	8	139585	8	U	EQUAL	n/a	n/a
+140.685	5.051	blank_screen	n/a	140685	8	U	EQUAL	n/a	n/a
+145.736	0.136	sequence_start	8	145736	8	U	EQUAL	17	n/a
+145.872	0.109	flash_nontarget	n/a	145872	8	U	EQUAL	17	I P S W Z 8
+146.090	0.110	flash_nontarget	n/a	146090	8	U	EQUAL	17	K M O V 4 5
+146.309	0.110	flash_nontarget	n/a	146309	8	U	EQUAL	17	D F X Y 2 6
+146.529	0.109	flash_target	n/a	146529	8	U	EQUAL	17	B E G N R U
+146.748	0.109	flash_nontarget	n/a	146748	8	U	EQUAL	17	A J Q T 1 9
+146.966	0.110	flash_nontarget	n/a	146966	8	U	EQUAL	17	C H L 3 7 _
+147.295	0.109	flash_nontarget	n/a	147295	8	U	EQUAL	17	A E J L N S
+147.514	0.109	flash_nontarget	n/a	147514	8	U	EQUAL	17	F Q V Y 1 3
+147.733	0.109	flash_nontarget	n/a	147733	8	U	EQUAL	17	M O 2 5 7 9
+147.952	0.109	flash_nontarget	n/a	147952	8	U	EQUAL	17	D G P Z 4 8
+148.171	0.109	flash_nontarget	n/a	148171	8	U	EQUAL	17	C H R T W _
+148.389	0.110	flash_target	n/a	148389	8	U	EQUAL	17	B I K U X 6
+148.719	0.109	flash_nontarget	n/a	148719	8	U	EQUAL	17	D M Q V 3 8
+148.938	0.109	flash_nontarget	n/a	148938	8	U	EQUAL	17	P S X 1 6 9
+149.157	0.109	flash_target	n/a	149157	8	U	EQUAL	17	A I N U W 7
+149.376	0.109	flash_nontarget	n/a	149376	8	U	EQUAL	17	C J L O Z 5
+149.595	0.111	flash_nontarget	n/a	149595	8	U	EQUAL	17	B E G R T _
+149.815	0.110	flash_nontarget	n/a	149815	8	U	EQUAL	17	F H K Y 2 4
+150.052	2.884	random_break	n/a	150052	8	U	EQUAL	n/a	n/a
+152.936	1.099	target_cue	9	152936	9	A	EQUAL	n/a	n/a
+154.035	5.066	blank_screen	n/a	154035	9	A	EQUAL	n/a	n/a
+159.101	0.137	sequence_start	9	159101	9	A	EQUAL	33	n/a
+159.238	0.109	flash_nontarget	n/a	159238	9	A	EQUAL	33	I K M R U W
+159.457	0.109	flash_nontarget	n/a	159457	9	A	EQUAL	33	D H P 1 6 8
+159.675	0.110	flash_nontarget	n/a	159675	9	A	EQUAL	33	E G L Q V 3
+159.894	0.110	flash_target	n/a	159894	9	A	EQUAL	33	A F J N Y 2
+160.113	0.110	flash_nontarget	n/a	160113	9	A	EQUAL	33	C O S Z 4 9
+160.333	0.109	flash_nontarget	n/a	160333	9	A	EQUAL	33	B T X 5 7 _
+160.660	0.110	flash_nontarget	n/a	160660	9	A	EQUAL	33	E L N P S 2
+160.880	0.109	flash_nontarget	n/a	160880	9	A	EQUAL	33	D F O 1 5 9
+161.099	0.109	flash_target	n/a	161099	9	A	EQUAL	33	A J U X Y 3
+161.318	0.110	flash_nontarget	n/a	161318	9	A	EQUAL	33	C H M W Z 7
+161.538	0.109	flash_nontarget	n/a	161538	9	A	EQUAL	33	B G I K R _
+161.756	0.110	flash_nontarget	n/a	161756	9	A	EQUAL	33	Q T V 4 6 8
+162.085	0.110	flash_nontarget	n/a	162085	9	A	EQUAL	33	C K R S U Z
+162.304	0.110	flash_nontarget	n/a	162304	9	A	EQUAL	33	I L N P X 7
+162.523	0.110	flash_target	n/a	162523	9	A	EQUAL	33	A O Q T 2 _
+162.742	0.110	flash_nontarget	n/a	162742	9	A	EQUAL	33	D Y 1 3 6 8
+162.961	0.110	flash_nontarget	n/a	162961	9	A	EQUAL	33	B E G J W 4
+163.181	0.109	flash_nontarget	n/a	163181	9	A	EQUAL	33	F H M V 5 9
+163.418	3.417	random_break	n/a	163418	9	A	EQUAL	n/a	n/a
+166.835	1.100	target_cue	10	166835	10	L	EQUAL	n/a	n/a
+167.935	5.050	blank_screen	n/a	167935	10	L	EQUAL	n/a	n/a
+172.985	0.136	sequence_start	10	172985	10	L	EQUAL	19	n/a
+173.121	0.110	flash_nontarget	n/a	173121	10	L	EQUAL	19	P U Z 2 4 5
+173.340	0.110	flash_nontarget	n/a	173340	10	L	EQUAL	19	H K R Y 1 3
+173.559	0.109	flash_nontarget	n/a	173559	10	L	EQUAL	19	F I N Q V 7
+173.778	0.110	flash_nontarget	n/a	173778	10	L	EQUAL	19	C E J M T 8
+173.998	0.109	flash_target	n/a	173998	10	L	EQUAL	19	B G L O X _
+174.217	0.110	flash_nontarget	n/a	174217	10	L	EQUAL	19	A D S W 6 9
+174.546	0.110	flash_nontarget	n/a	174546	10	L	EQUAL	19	D G N S 3 6
+174.765	0.109	flash_nontarget	n/a	174765	10	L	EQUAL	19	O R T 4 5 8
+174.984	0.109	flash_target	n/a	174984	10	L	EQUAL	19	B L P X 1 9
+175.203	0.109	flash_nontarget	n/a	175203	10	L	EQUAL	19	H J Q U Z 2
+175.422	0.109	flash_nontarget	n/a	175422	10	L	EQUAL	19	E I M V Y 7
+175.640	0.109	flash_nontarget	n/a	175640	10	L	EQUAL	19	A C F K W _
+175.969	0.109	flash_nontarget	n/a	175969	10	L	EQUAL	19	C F K N U Y
+176.187	0.110	flash_nontarget	n/a	176187	10	L	EQUAL	19	B D Q X Z 3
+176.406	0.110	flash_nontarget	n/a	176406	10	L	EQUAL	19	A E P S 1 9
+176.625	0.110	flash_target	n/a	176625	10	L	EQUAL	19	I L M W 4 6
+176.844	0.109	flash_nontarget	n/a	176844	10	L	EQUAL	19	H O T 2 5 7
+177.063	0.110	flash_nontarget	n/a	177063	10	L	EQUAL	19	G J R V 8 _
+177.302	4.399	random_break	n/a	177302	10	L	EQUAL	n/a	n/a
+181.701	1.100	target_cue	11	181701	11	1	13_59	n/a	n/a
+182.801	5.067	blank_screen	n/a	182801	11	1	13_59	n/a	n/a
+187.868	0.135	sequence_start	11	187868	11	1	13_59	12	n/a
+188.003	0.111	flash_nontarget	n/a	188003	11	1	13_59	12	G O Z 2 5 7
+188.223	0.109	flash_nontarget	n/a	188223	11	1	13_59	12	A C E H L 3
+188.442	0.109	flash_nontarget	n/a	188442	11	1	13_59	12	F K M U X 6
+188.660	0.109	flash_nontarget	n/a	188660	11	1	13_59	12	I P R S 4 9
+188.878	0.110	flash_target	n/a	188878	11	1	13_59	12	B D N W 1 _
+189.097	0.109	flash_nontarget	n/a	189097	11	1	13_59	12	J Q T V Y 8
+189.425	0.109	flash_nontarget	n/a	189425	11	1	13_59	12	B D I Z 2 4
+189.643	0.110	flash_nontarget	n/a	189643	11	1	13_59	12	C F G J T Y
+189.862	0.109	flash_target	n/a	189862	11	1	13_59	12	H K P R 1 _
+190.081	0.109	flash_nontarget	n/a	190081	11	1	13_59	12	E L O V X 8
+190.300	0.109	flash_nontarget	n/a	190300	11	1	13_59	12	A M W 5 7 9
+190.519	0.109	flash_nontarget	n/a	190519	11	1	13_59	12	N Q S U 3 6
+190.847	0.109	flash_nontarget	n/a	190847	11	1	13_59	12	F G J N 7 _
+191.065	0.109	flash_target	n/a	191065	11	1	13_59	12	B K R S 1 9
+191.284	0.109	flash_nontarget	n/a	191284	11	1	13_59	12	A C H M P 5
+191.503	0.109	flash_nontarget	n/a	191503	11	1	13_59	12	D I Q Z 3 8
+191.722	0.109	flash_nontarget	n/a	191722	11	1	13_59	12	L O T V X Y
+191.941	0.109	flash_nontarget	n/a	191941	11	1	13_59	12	E U W 2 4 6
+192.184	3.751	random_break	n/a	192184	11	1	13_59	n/a	n/a
+195.935	1.099	target_cue	12	195935	12	3	13_59	n/a	n/a
+197.034	5.050	blank_screen	n/a	197034	12	3	13_59	n/a	n/a
+202.084	0.136	sequence_start	12	202084	12	3	13_59	16	n/a
+202.220	0.109	flash_nontarget	n/a	202220	12	3	13_59	16	H Q X Z 5 8
+202.438	0.110	flash_nontarget	n/a	202438	12	3	13_59	16	J L M O 2 4
+202.657	0.110	flash_nontarget	n/a	202657	12	3	13_59	16	B D F T W Y
+202.876	0.110	flash_nontarget	n/a	202876	12	3	13_59	16	C G N V 7 9
+203.095	0.109	flash_nontarget	n/a	203095	12	3	13_59	16	K P R S 1 6
+203.314	0.109	flash_target	n/a	203314	12	3	13_59	16	A E I U 3 _
+203.642	0.110	flash_nontarget	n/a	203642	12	3	13_59	16	F H M P U 7
+203.861	0.110	flash_target	n/a	203861	12	3	13_59	16	C J N S 3 6
+204.080	0.110	flash_nontarget	n/a	204080	12	3	13_59	16	B D I R 1 9
+204.299	0.110	flash_nontarget	n/a	204299	12	3	13_59	16	E T V X Y 8
+204.518	0.110	flash_nontarget	n/a	204518	12	3	13_59	16	A K O W 4 5
+204.737	0.109	flash_nontarget	n/a	204737	12	3	13_59	16	G L Q Z 2 _
+205.065	0.110	flash_nontarget	n/a	205065	12	3	13_59	16	F I K P S 8
+205.284	0.110	flash_nontarget	n/a	205284	12	3	13_59	16	H J L Q T X
+205.503	0.109	flash_nontarget	n/a	205503	12	3	13_59	16	C G N U 2 9
+205.721	0.109	flash_nontarget	n/a	205721	12	3	13_59	16	B M V Z 4 5
+205.940	0.109	flash_target	n/a	205940	12	3	13_59	16	E O R 3 7 _
+206.159	0.109	flash_nontarget	n/a	206159	12	3	13_59	16	A D W Y 1 6
+206.401	3.850	random_break	n/a	206401	12	3	13_59	n/a	n/a
+210.251	1.100	target_cue	13	210251	13	_	13_59	n/a	n/a
+211.351	5.067	blank_screen	n/a	211351	13	_	13_59	n/a	n/a
+216.418	0.135	sequence_start	13	216418	13	_	13_59	7	n/a
+216.553	0.110	flash_nontarget	n/a	216553	13	_	13_59	7	B J N W 6 9
+216.772	0.110	flash_nontarget	n/a	216772	13	_	13_59	7	A H Q U 2 7
+216.992	0.109	flash_nontarget	n/a	216992	13	_	13_59	7	F K T X Y 8
+217.210	0.110	flash_target	n/a	217210	13	_	13_59	7	D P R S 3 _
+217.429	0.109	flash_nontarget	n/a	217429	13	_	13_59	7	C L M O V Z
+217.648	0.110	flash_nontarget	n/a	217648	13	_	13_59	7	E G I 1 4 5
+217.977	0.109	flash_nontarget	n/a	217977	13	_	13_59	7	D F G N P W
+218.196	0.109	flash_nontarget	n/a	218196	13	_	13_59	7	A C H L Q V
+218.415	0.109	flash_target	n/a	218415	13	_	13_59	7	B K M X Z _
+218.634	0.109	flash_nontarget	n/a	218634	13	_	13_59	7	J O T Y 1 8
+218.853	0.110	flash_nontarget	n/a	218853	13	_	13_59	7	E I R S 3 6
+219.072	0.110	flash_nontarget	n/a	219072	13	_	13_59	7	U 2 4 5 7 9
+219.400	0.110	flash_nontarget	n/a	219400	13	_	13_59	7	H P X Z 2 5
+219.619	0.110	flash_nontarget	n/a	219619	13	_	13_59	7	D I K R S 6
+219.838	0.110	flash_target	n/a	219838	13	_	13_59	7	F G N 1 8 _
+220.057	0.109	flash_nontarget	n/a	220057	13	_	13_59	7	C J Q U Y 4
+220.276	0.109	flash_nontarget	n/a	220276	13	_	13_59	7	A L M V 3 7
+220.495	0.109	flash_nontarget	n/a	220495	13	_	13_59	7	B E O T W 9
+220.734	3.100	random_break	n/a	220734	13	_	13_59	n/a	n/a
+223.834	1.100	target_cue	14	223834	14	5	13_59	n/a	n/a
+224.934	5.066	blank_screen	n/a	224934	14	5	13_59	n/a	n/a
+230.000	0.136	sequence_start	14	230000	14	5	13_59	28	n/a
+230.136	0.109	flash_nontarget	n/a	230136	14	5	13_59	28	D H Z 2 4 9
+230.355	0.110	flash_target	n/a	230355	14	5	13_59	28	E J Q T 3 5
+230.575	0.110	flash_nontarget	n/a	230575	14	5	13_59	28	M O V X Y 7
+230.794	0.110	flash_nontarget	n/a	230794	14	5	13_59	28	F I K W 1 6
+231.015	0.110	flash_nontarget	n/a	231015	14	5	13_59	28	A C L P S 8
+231.235	0.109	flash_nontarget	n/a	231235	14	5	13_59	28	B G N R U _
+231.563	0.110	flash_nontarget	n/a	231563	14	5	13_59	28	H K S U W 7
+231.784	0.110	flash_nontarget	n/a	231784	14	5	13_59	28	F J M V 1 8
+232.003	0.110	flash_nontarget	n/a	232003	14	5	13_59	28	B D I P R _
+232.223	0.109	flash_nontarget	n/a	232223	14	5	13_59	28	C G X Z 2 9
+232.443	0.110	flash_target	n/a	232443	14	5	13_59	28	E L O T 3 5
+232.662	0.110	flash_nontarget	n/a	232662	14	5	13_59	28	A N Q Y 4 6
+232.991	0.109	flash_target	n/a	232991	14	5	13_59	28	G I K N P 5
+233.210	0.109	flash_nontarget	n/a	233210	14	5	13_59	28	E R U Z 3 8
+233.429	0.109	flash_nontarget	n/a	233429	14	5	13_59	28	C H L O V 4
+233.648	0.109	flash_nontarget	n/a	233648	14	5	13_59	28	B D F W 2 9
+233.867	0.109	flash_nontarget	n/a	233867	14	5	13_59	28	A J Q S X 7
+234.085	0.109	flash_nontarget	n/a	234085	14	5	13_59	28	M T Y 1 6 _
+234.317	3.417	random_break	n/a	234317	14	5	13_59	n/a	n/a
+237.734	1.100	target_cue	15	237734	15	9	13_59	n/a	n/a
+238.834	5.050	blank_screen	n/a	238834	15	9	13_59	n/a	n/a
+243.884	0.136	sequence_start	15	243884	15	9	13_59	39	n/a
+244.020	0.110	flash_nontarget	n/a	244020	15	9	13_59	39	D M Q 1 4 6
+244.239	0.109	flash_nontarget	n/a	244239	15	9	13_59	39	G I K U Z 2
+244.458	0.109	flash_nontarget	n/a	244458	15	9	13_59	39	A H R V Y 8
+244.677	0.109	flash_nontarget	n/a	244677	15	9	13_59	39	B F P X 5 7
+244.896	0.110	flash_nontarget	n/a	244896	15	9	13_59	39	C E N S 3 _
+245.115	0.110	flash_target	n/a	245115	15	9	13_59	39	J L O T W 9
+245.444	0.109	flash_nontarget	n/a	245444	15	9	13_59	39	A H Q X Z 8
+245.663	0.111	flash_nontarget	n/a	245663	15	9	13_59	39	N P R U 5 _
+245.884	0.109	flash_target	n/a	245884	15	9	13_59	39	C J O 1 6 9
+246.103	0.110	flash_nontarget	n/a	246103	15	9	13_59	39	D I M T Y 7
+246.322	0.110	flash_nontarget	n/a	246322	15	9	13_59	39	B E G L V 3
+246.542	0.109	flash_nontarget	n/a	246542	15	9	13_59	39	F K S W 2 4
+246.870	0.110	flash_target	n/a	246870	15	9	13_59	39	A O W 2 4 9
+247.089	0.110	flash_nontarget	n/a	247089	15	9	13_59	39	E I P S U _
+247.308	0.110	flash_nontarget	n/a	247308	15	9	13_59	39	T V Y 1 3 6
+247.527	0.110	flash_nontarget	n/a	247527	15	9	13_59	39	D H L Q X Z
+247.747	0.109	flash_nontarget	n/a	247747	15	9	13_59	39	C G J N 5 7
+247.966	0.109	flash_nontarget	n/a	247966	15	9	13_59	39	B F K M R 8
+248.200	3.634	random_break	n/a	248200	15	9	13_59	n/a	n/a
+251.834	1.099	target_cue	16	251834	16	F	FALSE	n/a	n/a
+252.933	5.051	blank_screen	n/a	252933	16	F	FALSE	n/a	n/a
+257.984	0.135	sequence_start	16	257984	16	F	FALSE	10	n/a
+258.119	0.109	flash_nontarget	n/a	258119	16	F	FALSE	10	A I X 6 8 _
+258.338	0.109	flash_target	n/a	258338	16	F	FALSE	10	B F O S 1 9
+258.556	0.110	flash_nontarget	n/a	258556	16	F	FALSE	10	H J L W 2 7
+258.775	0.109	flash_nontarget	n/a	258775	16	F	FALSE	10	D K N P R 5
+258.994	0.109	flash_nontarget	n/a	258994	16	F	FALSE	10	E M T V Y 3
+259.212	0.110	flash_nontarget	n/a	259212	16	F	FALSE	10	C G Q U Z 4
+259.541	0.109	flash_nontarget	n/a	259541	16	F	FALSE	10	D G I W 4 5
+259.760	0.110	flash_nontarget	n/a	259760	16	F	FALSE	10	B K R T 3 8
+259.979	0.109	flash_nontarget	n/a	259979	16	F	FALSE	10	A J N Q V Y
+260.198	0.109	flash_target	n/a	260198	16	F	FALSE	10	F H O S X 9
+260.417	0.109	flash_nontarget	n/a	260417	16	F	FALSE	10	C E L 1 6 _
+260.636	0.109	flash_nontarget	n/a	260636	16	F	FALSE	10	M P U Z 2 7
+260.964	0.110	flash_nontarget	n/a	260964	16	F	FALSE	10	B E G J 5 8
+261.183	0.110	flash_nontarget	n/a	261183	16	F	FALSE	10	S U W 4 6 9
+261.402	0.109	flash_nontarget	n/a	261402	16	F	FALSE	10	C L O X 2 _
+261.621	0.109	flash_nontarget	n/a	261621	16	F	FALSE	10	D H Q V Z 7
+261.839	0.110	flash_target	n/a	261839	16	F	FALSE	10	A F I K N P
+262.058	0.110	flash_nontarget	n/a	262058	16	F	FALSE	10	M R T Y 1 3
+262.300	3.850	random_break	n/a	262300	16	F	FALSE	n/a	n/a
+266.150	1.100	target_cue	17	266150	17	A	FALSE	n/a	n/a
+267.250	5.049	blank_screen	n/a	267250	17	A	FALSE	n/a	n/a
+272.299	0.137	sequence_start	17	272299	17	A	FALSE	13	n/a
+272.436	0.110	flash_nontarget	n/a	272436	17	A	FALSE	13	G I K N S V
+272.656	0.110	flash_nontarget	n/a	272656	17	A	FALSE	13	B D P R Y 8
+272.875	0.110	flash_nontarget	n/a	272875	17	A	FALSE	13	F J M U 2 _
+273.095	0.109	flash_nontarget	n/a	273095	17	A	FALSE	13	C Q T X 6 9
+273.314	0.109	flash_target	n/a	273314	17	A	FALSE	13	A W Z 4 5 7
+273.533	0.109	flash_nontarget	n/a	273533	17	A	FALSE	13	E H L O 1 3
+273.861	0.109	flash_nontarget	n/a	273861	17	A	FALSE	13	D U Z 5 7 9
+274.080	0.109	flash_nontarget	n/a	274080	17	A	FALSE	13	B F G I K X
+274.299	0.109	flash_nontarget	n/a	274299	17	A	FALSE	13	E H P R 3 6
+274.518	0.109	flash_nontarget	n/a	274518	17	A	FALSE	13	J L O S V 4
+274.737	0.109	flash_target	n/a	274737	17	A	FALSE	13	A M T W 2 _
+274.955	0.110	flash_nontarget	n/a	274955	17	A	FALSE	13	C N Q Y 1 8
+275.284	0.110	flash_nontarget	n/a	275284	17	A	FALSE	13	M P T X 1 3
+275.503	0.109	flash_nontarget	n/a	275503	17	A	FALSE	13	I K U Z 5 _
+275.722	0.109	flash_nontarget	n/a	275722	17	A	FALSE	13	C E G 2 7 9
+275.940	0.109	flash_nontarget	n/a	275940	17	A	FALSE	13	D L N Q S 4
+276.159	0.109	flash_nontarget	n/a	276159	17	A	FALSE	13	B J O W Y 6
+276.378	0.109	flash_target	n/a	276378	17	A	FALSE	13	A F H R V 8
+276.616	2.884	random_break	n/a	276616	17	A	FALSE	n/a	n/a
+279.500	1.100	target_cue	18	279500	18	L	FALSE	n/a	n/a
+280.600	5.050	blank_screen	n/a	280600	18	L	FALSE	n/a	n/a
+285.650	0.136	sequence_start	18	285650	18	L	FALSE	35	n/a
+285.786	0.110	flash_nontarget	n/a	285786	18	L	FALSE	35	C K P R U 9
+286.006	0.111	flash_target	n/a	286006	18	L	FALSE	35	B L O 1 5 _
+286.227	0.109	flash_nontarget	n/a	286227	18	L	FALSE	35	H J Z 2 4 7
+286.446	0.109	flash_nontarget	n/a	286446	18	L	FALSE	35	A Q T V X 6
+286.665	0.109	flash_nontarget	n/a	286665	18	L	FALSE	35	D F G N S W
+286.884	0.110	flash_nontarget	n/a	286884	18	L	FALSE	35	E I M Y 3 8
+287.214	0.110	flash_nontarget	n/a	287214	18	L	FALSE	35	A K S V 1 5
+287.435	0.110	flash_target	n/a	287435	18	L	FALSE	35	H L T 6 8 _
+287.654	0.110	flash_nontarget	n/a	287654	18	L	FALSE	35	B E M X 3 7
+287.874	0.110	flash_nontarget	n/a	287874	18	L	FALSE	35	C F J O R Z
+288.094	0.111	flash_nontarget	n/a	288094	18	L	FALSE	35	D I P W 4 9
+288.315	0.110	flash_nontarget	n/a	288315	18	L	FALSE	35	G N Q U Y 2
+288.645	0.110	flash_nontarget	n/a	288645	18	L	FALSE	35	B D G Z 4 7
+288.864	0.110	flash_nontarget	n/a	288864	18	L	FALSE	35	A E I R T Y
+289.083	0.110	flash_nontarget	n/a	289083	18	L	FALSE	35	H K M P 1 3
+289.302	0.109	flash_nontarget	n/a	289302	18	L	FALSE	35	C F Q V X 5
+289.521	0.109	flash_nontarget	n/a	289521	18	L	FALSE	35	J N S U 2 9
+289.740	0.109	flash_target	n/a	289740	18	L	FALSE	35	L O W 6 8 _
+289.983	3.967	random_break	n/a	289983	18	L	FALSE	n/a	n/a
+293.950	1.100	target_cue	19	293950	19	S	FALSE	n/a	n/a
+295.050	5.050	blank_screen	n/a	295050	19	S	FALSE	n/a	n/a
+300.100	0.135	sequence_start	19	300100	19	S	FALSE	25	n/a
+300.235	0.110	flash_nontarget	n/a	300235	19	S	FALSE	25	G I K P Z 3
+300.456	0.110	flash_nontarget	n/a	300456	19	S	FALSE	25	C F M U W 4
+300.677	0.110	flash_target	n/a	300677	19	S	FALSE	25	E N R S V _
+300.896	0.109	flash_nontarget	n/a	300896	19	S	FALSE	25	A H J T Y 8
+301.114	0.109	flash_nontarget	n/a	301114	19	S	FALSE	25	L Q X 1 6 9
+301.333	0.109	flash_nontarget	n/a	301333	19	S	FALSE	25	B D O 2 5 7
+301.661	0.110	flash_target	n/a	301661	19	S	FALSE	25	H J S U W 7
+301.881	0.110	flash_nontarget	n/a	301881	19	S	FALSE	25	D G O R Y _
+302.101	0.109	flash_nontarget	n/a	302101	19	S	FALSE	25	B F I V X Z
+302.320	0.109	flash_nontarget	n/a	302320	19	S	FALSE	25	A K P T 2 5
+302.539	0.109	flash_nontarget	n/a	302539	19	S	FALSE	25	E L N 3 6 8
+302.758	0.109	flash_nontarget	n/a	302758	19	S	FALSE	25	C M Q 1 4 9
+303.086	0.110	flash_nontarget	n/a	303086	19	S	FALSE	25	H K T W 2 4
+303.306	0.111	flash_nontarget	n/a	303306	19	S	FALSE	25	B D F I X 9
+303.527	0.110	flash_nontarget	n/a	303527	19	S	FALSE	25	G N P R 1 8
+303.748	0.109	flash_target	n/a	303748	19	S	FALSE	25	A L Q S U 7
+303.967	0.109	flash_nontarget	n/a	303967	19	S	FALSE	25	M V Y 3 6 _
+304.185	0.110	flash_nontarget	n/a	304185	19	S	FALSE	25	C E J O Z 5
+304.416	3.967	random_break	n/a	304416	19	S	FALSE	n/a	n/a
+308.383	1.101	target_cue	20	308383	20	E	FALSE	n/a	n/a
+309.484	5.066	blank_screen	n/a	309484	20	E	FALSE	n/a	n/a
+314.550	0.137	sequence_start	20	314550	20	E	FALSE	1	n/a
+314.687	0.109	flash_nontarget	n/a	314687	20	E	FALSE	1	H K M P Z 9
+314.906	0.110	flash_nontarget	n/a	314906	20	E	FALSE	1	C G J 1 6 _
+315.125	0.109	flash_nontarget	n/a	315125	20	E	FALSE	1	F O R T V Y
+315.343	0.110	flash_nontarget	n/a	315343	20	E	FALSE	1	A D N U 2 7
+315.562	0.109	flash_nontarget	n/a	315562	20	E	FALSE	1	B L Q X 3 5
+315.780	0.110	flash_target	n/a	315780	20	E	FALSE	1	E I S W 4 8
+316.108	0.110	flash_nontarget	n/a	316108	20	E	FALSE	1	B J S V Z 9
+316.327	0.110	flash_nontarget	n/a	316327	20	E	FALSE	1	C G N Q X 5
+316.546	0.109	flash_target	n/a	316546	20	E	FALSE	1	E L O Y 1 3
+316.765	0.109	flash_nontarget	n/a	316765	20	E	FALSE	1	I M P U 2 _
+316.984	0.109	flash_nontarget	n/a	316984	20	E	FALSE	1	A H R T 4 7
+317.203	0.110	flash_nontarget	n/a	317203	20	E	FALSE	1	D F K W 6 8
+317.532	0.110	flash_nontarget	n/a	317532	20	E	FALSE	1	N P R U Y 3
+317.751	0.109	flash_nontarget	n/a	317751	20	E	FALSE	1	D G K V 6 8
+317.970	0.109	flash_nontarget	n/a	317970	20	E	FALSE	1	F H Q S Z 9
+318.189	0.109	flash_nontarget	n/a	318189	20	E	FALSE	1	B L T 2 4 7
+318.408	0.109	flash_target	n/a	318408	20	E	FALSE	1	E J M O W 1
+318.626	0.110	flash_nontarget	n/a	318626	20	E	FALSE	1	A C I X 5 _
+318.866	3.217	random_break	n/a	318866	20	E	FALSE	n/a	n/a
+322.083	1.099	target_cue	21	322083	21	H	HEAVY	n/a	n/a
+323.182	5.050	blank_screen	n/a	323182	21	H	HEAVY	n/a	n/a
+328.232	0.135	sequence_start	21	328232	21	H	HEAVY	18	n/a
+328.367	0.109	flash_nontarget	n/a	328367	21	H	HEAVY	18	C F S 5 7 9
+328.586	0.109	flash_nontarget	n/a	328586	21	H	HEAVY	18	E J N U 3 8
+328.805	0.109	flash_nontarget	n/a	328805	21	H	HEAVY	18	A L M W 6 _
+329.023	0.110	flash_nontarget	n/a	329023	21	H	HEAVY	18	D G O R T V
+329.242	0.110	flash_nontarget	n/a	329242	21	H	HEAVY	18	B I Q X Y 1
+329.462	0.109	flash_target	n/a	329462	21	H	HEAVY	18	H K P Z 2 4
+329.791	0.109	flash_target	n/a	329791	21	H	HEAVY	18	C H K P R 5
+330.010	0.109	flash_nontarget	n/a	330010	21	H	HEAVY	18	A J M W 6 8
+330.229	0.109	flash_nontarget	n/a	330229	21	H	HEAVY	18	N S Z 2 4 7
+330.447	0.110	flash_nontarget	n/a	330447	21	H	HEAVY	18	E L Q U Y _
+330.666	0.110	flash_nontarget	n/a	330666	21	H	HEAVY	18	F G O X 1 9
+330.885	0.110	flash_nontarget	n/a	330885	21	H	HEAVY	18	B D I T V 3
+331.214	0.109	flash_nontarget	n/a	331214	21	H	HEAVY	18	L T V 4 6 9
+331.433	0.109	flash_nontarget	n/a	331433	21	H	HEAVY	18	E G N Q S 7
+331.652	0.109	flash_nontarget	n/a	331652	21	H	HEAVY	18	F U W Z 2 5
+331.871	0.110	flash_target	n/a	331871	21	H	HEAVY	18	C H K 1 8 _
+332.090	0.110	flash_nontarget	n/a	332090	21	H	HEAVY	18	A D I P X Y
+332.309	0.110	flash_nontarget	n/a	332309	21	H	HEAVY	18	B J M O R 3
+332.549	2.883	random_break	n/a	332549	21	H	HEAVY	n/a	n/a
+335.432	1.100	target_cue	22	335432	22	E	HEAVY	n/a	n/a
+336.532	5.051	blank_screen	n/a	336532	22	E	HEAVY	n/a	n/a
+341.583	0.136	sequence_start	22	341583	22	E	HEAVY	14	n/a
+341.719	0.110	flash_nontarget	n/a	341719	22	E	HEAVY	14	D I N S 2 6
+341.939	0.110	flash_nontarget	n/a	341939	22	E	HEAVY	14	F K R W Z 9
+342.159	0.110	flash_nontarget	n/a	342159	22	E	HEAVY	14	C G Q T 4 8
+342.379	0.110	flash_nontarget	n/a	342379	22	E	HEAVY	14	H M O Y 7 _
+342.598	0.110	flash_nontarget	n/a	342598	22	E	HEAVY	14	B L P U X 3
+342.818	0.109	flash_target	n/a	342818	22	E	HEAVY	14	A E J V 1 5
+343.146	0.110	flash_nontarget	n/a	343146	22	E	HEAVY	14	A C M P 6 _
+343.366	0.109	flash_target	n/a	343366	22	E	HEAVY	14	E R S U W Z
+343.584	0.110	flash_nontarget	n/a	343584	22	E	HEAVY	14	B D G O 5 7
+343.804	0.109	flash_nontarget	n/a	343804	22	E	HEAVY	14	F J Q V 1 8
+344.023	0.109	flash_nontarget	n/a	344023	22	E	HEAVY	14	I K N X Y 3
+344.241	0.110	flash_nontarget	n/a	344241	22	E	HEAVY	14	H L T 2 4 9
+344.569	0.110	flash_nontarget	n/a	344569	22	E	HEAVY	14	A K N R 4 6
+344.788	0.110	flash_nontarget	n/a	344788	22	E	HEAVY	14	F I Q X Z _
+345.008	0.109	flash_target	n/a	345008	22	E	HEAVY	14	B E M O Y 8
+345.227	0.109	flash_nontarget	n/a	345227	22	E	HEAVY	14	J S U W 2 7
+345.446	0.110	flash_nontarget	n/a	345446	22	E	HEAVY	14	C H V 1 5 9
+345.665	0.110	flash_nontarget	n/a	345665	22	E	HEAVY	14	D G L P T 3
+345.899	3.000	random_break	n/a	345899	22	E	HEAVY	n/a	n/a
+348.899	1.100	target_cue	23	348899	23	A	HEAVY	n/a	n/a
+349.999	5.049	blank_screen	n/a	349999	23	A	HEAVY	n/a	n/a
+355.048	0.135	sequence_start	23	355048	23	A	HEAVY	3	n/a
+355.183	0.110	flash_nontarget	n/a	355183	23	A	HEAVY	3	C E T Y 1 3
+355.403	0.110	flash_nontarget	n/a	355403	23	A	HEAVY	3	B S U 2 6 _
+355.623	0.110	flash_nontarget	n/a	355623	23	A	HEAVY	3	D G R Z 4 8
+355.843	0.110	flash_nontarget	n/a	355843	23	A	HEAVY	3	F H J M O Q
+356.063	0.109	flash_target	n/a	356063	23	A	HEAVY	3	A L N P W 5
+356.282	0.110	flash_nontarget	n/a	356282	23	A	HEAVY	3	I K V X 7 9
+356.610	0.110	flash_target	n/a	356610	23	A	HEAVY	3	A C E H U X
+356.830	0.110	flash_nontarget	n/a	356830	23	A	HEAVY	3	D G N P R 1
+357.049	0.109	flash_nontarget	n/a	357049	23	A	HEAVY	3	M O W 2 4 6
+357.267	0.109	flash_nontarget	n/a	357267	23	A	HEAVY	3	L Q T Y 3 8
+357.485	0.110	flash_nontarget	n/a	357485	23	A	HEAVY	3	F I K V Z _
+357.705	0.109	flash_nontarget	n/a	357705	23	A	HEAVY	3	B J S 5 7 9
+358.033	0.110	flash_nontarget	n/a	358033	23	A	HEAVY	3	C O Q X 2 _
+358.253	0.109	flash_target	n/a	358253	23	A	HEAVY	3	A N P U Z 3
+358.472	0.110	flash_nontarget	n/a	358472	23	A	HEAVY	3	B D F M R V
+358.692	0.110	flash_nontarget	n/a	358692	23	A	HEAVY	3	H J T Y 6 9
+358.911	0.110	flash_nontarget	n/a	358911	23	A	HEAVY	3	E L S W 5 7
+359.130	0.109	flash_nontarget	n/a	359130	23	A	HEAVY	3	G I K 1 4 8
+359.365	2.884	random_break	n/a	359365	23	A	HEAVY	n/a	n/a
+362.249	1.099	target_cue	24	362249	24	V	HEAVY	n/a	n/a
+363.348	5.050	blank_screen	n/a	363348	24	V	HEAVY	n/a	n/a
+368.398	0.136	sequence_start	24	368398	24	V	HEAVY	34	n/a
+368.534	0.109	flash_nontarget	n/a	368534	24	V	HEAVY	34	M P Y 6 8 _
+368.753	0.109	flash_target	n/a	368753	24	V	HEAVY	34	B D F N Q V
+368.971	0.110	flash_nontarget	n/a	368971	24	V	HEAVY	34	A C H K R 2
+369.190	0.109	flash_nontarget	n/a	369190	24	V	HEAVY	34	G I U X Z 5
+369.409	0.111	flash_nontarget	n/a	369409	24	V	HEAVY	34	E J O T 3 7
+369.631	0.109	flash_nontarget	n/a	369631	24	V	HEAVY	34	L S W 1 4 9
+369.959	0.109	flash_nontarget	n/a	369959	24	V	HEAVY	34	D H M 4 5 8
+370.177	0.109	flash_nontarget	n/a	370177	24	V	HEAVY	34	A E X Y 2 6
+370.395	0.110	flash_nontarget	n/a	370395	24	V	HEAVY	34	F J R S 3 7
+370.614	0.110	flash_nontarget	n/a	370614	24	V	HEAVY	34	B G N P U _
+370.833	0.109	flash_nontarget	n/a	370833	24	V	HEAVY	34	C K O W Z 9
+371.051	0.110	flash_target	n/a	371051	24	V	HEAVY	34	I L Q T V 1
+371.380	0.109	flash_target	n/a	371380	24	V	HEAVY	34	A T V Y 1 3
+371.599	0.110	flash_nontarget	n/a	371599	24	V	HEAVY	34	C K R W 4 8
+371.819	0.109	flash_nontarget	n/a	371819	24	V	HEAVY	34	B G I N 6 9
+372.039	0.110	flash_nontarget	n/a	372039	24	V	HEAVY	34	F J O S 2 _
+372.259	0.109	flash_nontarget	n/a	372259	24	V	HEAVY	34	D H M Q X Z
+372.478	0.109	flash_nontarget	n/a	372478	24	V	HEAVY	34	E L P U 5 7
+372.715	3.750	random_break	n/a	372715	24	V	HEAVY	n/a	n/a
+376.465	1.103	target_cue	25	376465	25	Y	HEAVY	n/a	n/a
+377.568	5.047	blank_screen	n/a	377568	25	Y	HEAVY	n/a	n/a
+382.615	0.135	sequence_start	25	382615	25	Y	HEAVY	6	n/a
+382.750	0.109	flash_nontarget	n/a	382750	25	Y	HEAVY	6	A H J T 8 _
+382.969	0.109	flash_nontarget	n/a	382969	25	Y	HEAVY	6	E G N S W Z
+383.188	0.109	flash_nontarget	n/a	383188	25	Y	HEAVY	6	R 2 4 5 7 9
+383.407	0.109	flash_nontarget	n/a	383407	25	Y	HEAVY	6	C F K P X 6
+383.626	0.109	flash_target	n/a	383626	25	Y	HEAVY	6	D I L Q U Y
+383.845	0.109	flash_nontarget	n/a	383845	25	Y	HEAVY	6	B M O V 1 3
+384.173	0.110	flash_nontarget	n/a	384173	25	Y	HEAVY	6	A M O Q 5 _
+384.392	0.110	flash_nontarget	n/a	384392	25	Y	HEAVY	6	F H P T 1 8
+384.611	0.110	flash_target	n/a	384611	25	Y	HEAVY	6	B E R Y 2 6
+384.830	0.110	flash_nontarget	n/a	384830	25	Y	HEAVY	6	G N V X 3 7
+385.049	0.110	flash_nontarget	n/a	385049	25	Y	HEAVY	6	C J L W 4 9
+385.268	0.109	flash_nontarget	n/a	385268	25	Y	HEAVY	6	D I K S U Z
+385.596	0.110	flash_nontarget	n/a	385596	25	Y	HEAVY	6	H J V 4 5 7
+385.815	0.110	flash_nontarget	n/a	385815	25	Y	HEAVY	6	A I N S Z 8
+386.035	0.110	flash_nontarget	n/a	386035	25	Y	HEAVY	6	B K O T X 1
+386.256	0.110	flash_target	n/a	386256	25	Y	HEAVY	6	G L W Y 2 _
+386.477	0.110	flash_nontarget	n/a	386477	25	Y	HEAVY	6	C E P R U 3
+386.697	0.110	flash_nontarget	n/a	386697	25	Y	HEAVY	6	D F M Q 6 9
+386.931	3.217	random_break	n/a	386931	25	Y	HEAVY	n/a	n/a
+390.148	1.100	target_cue	26	390148	26	A	ABOUT	n/a	n/a
+391.248	5.050	blank_screen	n/a	391248	26	A	ABOUT	n/a	n/a
+396.298	0.136	sequence_start	26	396298	26	A	ABOUT	29	n/a
+396.434	0.110	flash_nontarget	n/a	396434	26	A	ABOUT	29	D N P R 2 4
+396.654	0.110	flash_nontarget	n/a	396654	26	A	ABOUT	29	E H O T 3 8
+396.874	0.110	flash_target	n/a	396874	26	A	ABOUT	29	A F M X Y 6
+397.093	0.110	flash_nontarget	n/a	397093	26	A	ABOUT	29	I K S W Z 5
+397.313	0.110	flash_nontarget	n/a	397313	26	A	ABOUT	29	B J Q V 1 9
+397.533	0.109	flash_nontarget	n/a	397533	26	A	ABOUT	29	C G L U 7 _
+397.861	0.110	flash_nontarget	n/a	397861	26	A	ABOUT	29	C E J M W 5
+398.081	0.109	flash_nontarget	n/a	398081	26	A	ABOUT	29	B K R U Z 7
+398.300	0.110	flash_nontarget	n/a	398300	26	A	ABOUT	29	D O V 1 4 8
+398.519	0.110	flash_target	n/a	398519	26	A	ABOUT	29	A L N P Y 9
+398.739	0.109	flash_nontarget	n/a	398739	26	A	ABOUT	29	F H T X 2 6
+398.958	0.110	flash_nontarget	n/a	398958	26	A	ABOUT	29	G I Q S 3 _
+399.287	0.109	flash_nontarget	n/a	399287	26	A	ABOUT	29	C E G P Z 3
+399.506	0.109	flash_nontarget	n/a	399506	26	A	ABOUT	29	B M O Q T 8
+399.724	0.110	flash_target	n/a	399724	26	A	ABOUT	29	A K N V Y 6
+399.943	0.109	flash_nontarget	n/a	399943	26	A	ABOUT	29	F J R S 2 7
+400.162	0.109	flash_nontarget	n/a	400162	26	A	ABOUT	29	D H X 1 5 _
+400.381	0.109	flash_nontarget	n/a	400381	26	A	ABOUT	29	I L U W 4 9
+400.615	3.850	random_break	n/a	400615	26	A	ABOUT	n/a	n/a
+404.465	1.100	target_cue	27	404465	27	B	ABOUT	n/a	n/a
+405.565	5.049	blank_screen	n/a	405565	27	B	ABOUT	n/a	n/a
+410.614	0.136	sequence_start	27	410614	27	B	ABOUT	8	n/a
+410.750	0.110	flash_nontarget	n/a	410750	27	B	ABOUT	8	E G O R 5 8
+410.969	0.110	flash_nontarget	n/a	410969	27	B	ABOUT	8	H P S X 2 6
+411.188	0.109	flash_nontarget	n/a	411188	27	B	ABOUT	8	I K T 3 7 _
+411.406	0.109	flash_nontarget	n/a	411406	27	B	ABOUT	8	F J N Q V Z
+411.625	0.110	flash_target	n/a	411625	27	B	ABOUT	8	B D L U Y 9
+411.845	0.110	flash_nontarget	n/a	411845	27	B	ABOUT	8	A C M W 1 4
+412.173	0.110	flash_nontarget	n/a	412173	27	B	ABOUT	8	K M O 1 4 5
+412.392	0.110	flash_target	n/a	412392	27	B	ABOUT	8	B D G L Y 3
+412.611	0.109	flash_nontarget	n/a	412611	27	B	ABOUT	8	J N V X Z 9
+412.830	0.109	flash_nontarget	n/a	412830	27	B	ABOUT	8	A E I S 2 7
+413.048	0.110	flash_nontarget	n/a	413048	27	B	ABOUT	8	C F H Q T 8
+413.267	0.110	flash_nontarget	n/a	413267	27	B	ABOUT	8	P R U W 6 _
+413.596	0.109	flash_nontarget	n/a	413596	27	B	ABOUT	8	E J L O Y 8
+413.814	0.110	flash_nontarget	n/a	413814	27	B	ABOUT	8	G N S V 3 5
+414.033	0.109	flash_nontarget	n/a	414033	27	B	ABOUT	8	A H P W Z _
+414.252	0.110	flash_nontarget	n/a	414252	27	B	ABOUT	8	D M R T 4 7
+414.471	0.109	flash_nontarget	n/a	414471	27	B	ABOUT	8	C Q U X 2 6
+414.689	0.110	flash_target	n/a	414689	27	B	ABOUT	8	B F I K 1 9
+414.931	3.100	random_break	n/a	414931	27	B	ABOUT	n/a	n/a
+418.031	1.100	target_cue	28	418031	28	O	ABOUT	n/a	n/a
+419.131	5.050	blank_screen	n/a	419131	28	O	ABOUT	n/a	n/a
+424.181	0.136	sequence_start	28	424181	28	O	ABOUT	37	n/a
+424.317	0.109	flash_nontarget	n/a	424317	28	O	ABOUT	37	E J W Z 5 8
+424.535	0.109	flash_target	n/a	424535	28	O	ABOUT	37	F K O R T 1
+424.754	0.110	flash_nontarget	n/a	424754	28	O	ABOUT	37	C H M Q V 4
+424.974	0.109	flash_nontarget	n/a	424974	28	O	ABOUT	37	I L S X 3 _
+425.193	0.110	flash_nontarget	n/a	425193	28	O	ABOUT	37	A P U Y 2 7
+425.412	0.109	flash_nontarget	n/a	425412	28	O	ABOUT	37	B D G N 6 9
+425.740	0.110	flash_nontarget	n/a	425740	28	O	ABOUT	37	C P S 1 3 6
+425.959	0.110	flash_nontarget	n/a	425959	28	O	ABOUT	37	F G T V X Y
+426.178	0.111	flash_nontarget	n/a	426178	28	O	ABOUT	37	B Z 4 5 7 9
+426.399	0.110	flash_nontarget	n/a	426399	28	O	ABOUT	37	L M Q U 2 _
+426.618	0.110	flash_target	n/a	426618	28	O	ABOUT	37	E H J O W 8
+426.837	0.109	flash_nontarget	n/a	426837	28	O	ABOUT	37	A D I K N R
+427.165	0.110	flash_nontarget	n/a	427165	28	O	ABOUT	37	B G J S W 1
+427.384	0.110	flash_nontarget	n/a	427384	28	O	ABOUT	37	H P U 3 6 8
+427.603	0.110	flash_target	n/a	427603	28	O	ABOUT	37	A M O Q V Y
+427.822	0.109	flash_nontarget	n/a	427822	28	O	ABOUT	37	E I N R 4 9
+428.041	0.110	flash_nontarget	n/a	428041	28	O	ABOUT	37	C L X Z 5 _
+428.260	0.110	flash_nontarget	n/a	428260	28	O	ABOUT	37	D F K T 2 7
+428.497	4.184	random_break	n/a	428497	28	O	ABOUT	n/a	n/a
+432.681	1.100	target_cue	29	432681	29	U	ABOUT	n/a	n/a
+433.781	5.066	blank_screen	n/a	433781	29	U	ABOUT	n/a	n/a
+438.847	0.135	sequence_start	29	438847	29	U	ABOUT	27	n/a
+438.982	0.110	flash_nontarget	n/a	438982	29	U	ABOUT	27	A T V Y 6 9
+439.201	0.110	flash_nontarget	n/a	439201	29	U	ABOUT	27	G J O X 5 7
+439.420	0.109	flash_nontarget	n/a	439420	29	U	ABOUT	27	C E H L W 1
+439.639	0.110	flash_nontarget	n/a	439639	29	U	ABOUT	27	D F S 3 8 _
+439.858	0.109	flash_nontarget	n/a	439858	29	U	ABOUT	27	I K N P R 4
+440.077	0.110	flash_target	n/a	440077	29	U	ABOUT	27	B M Q U Z 2
+440.406	0.110	flash_nontarget	n/a	440406	29	U	ABOUT	27	C G N P S 1
+440.626	0.109	flash_nontarget	n/a	440626	29	U	ABOUT	27	E L O W 2 6
+440.845	0.110	flash_nontarget	n/a	440845	29	U	ABOUT	27	D K R T 3 7
+441.065	0.111	flash_nontarget	n/a	441065	29	U	ABOUT	27	A H M Y 8 _
+441.286	0.110	flash_target	n/a	441286	29	U	ABOUT	27	B F I Q U 4
+441.506	0.109	flash_nontarget	n/a	441506	29	U	ABOUT	27	J V X Z 5 9
+441.834	0.109	flash_nontarget	n/a	441834	29	U	ABOUT	27	C F K S X 5
+442.053	0.109	flash_nontarget	n/a	442053	29	U	ABOUT	27	J O W Y 8 _
+442.272	0.109	flash_nontarget	n/a	442272	29	U	ABOUT	27	E I M Z 3 7
+442.491	0.109	flash_nontarget	n/a	442491	29	U	ABOUT	27	B L Q V 1 9
+442.710	0.110	flash_target	n/a	442710	29	U	ABOUT	27	G N R U 2 6
+442.930	0.109	flash_nontarget	n/a	442930	29	U	ABOUT	27	A D H P T 4
+443.164	3.533	random_break	n/a	443164	29	U	ABOUT	n/a	n/a
+446.697	1.100	target_cue	30	446697	30	T	ABOUT	n/a	n/a
+447.797	5.050	blank_screen	n/a	447797	30	T	ABOUT	n/a	n/a
+452.847	0.135	sequence_start	30	452847	30	T	ABOUT	40	n/a
+452.982	0.109	flash_target	n/a	452982	30	T	ABOUT	40	A D I K T 3
+453.200	0.110	flash_nontarget	n/a	453200	30	T	ABOUT	40	G O V Y 6 _
+453.419	0.110	flash_nontarget	n/a	453419	30	T	ABOUT	40	C J L S 5 8
+453.638	0.110	flash_nontarget	n/a	453638	30	T	ABOUT	40	H M Q U X Z
+453.858	0.109	flash_nontarget	n/a	453858	30	T	ABOUT	40	B F N 2 7 9
+454.077	0.109	flash_nontarget	n/a	454077	30	T	ABOUT	40	E P R W 1 4
+454.405	0.110	flash_target	n/a	454405	30	T	ABOUT	40	J T X Y 6 8
+454.625	0.109	flash_nontarget	n/a	454625	30	T	ABOUT	40	N P R S U W
+454.843	0.110	flash_nontarget	n/a	454843	30	T	ABOUT	40	B D I V 5 9
+455.062	0.110	flash_nontarget	n/a	455062	30	T	ABOUT	40	C H K M O 1
+455.282	0.109	flash_nontarget	n/a	455282	30	T	ABOUT	40	E G L Z 3 _
+455.501	0.109	flash_nontarget	n/a	455501	30	T	ABOUT	40	A F Q 2 4 7
+455.830	0.109	flash_nontarget	n/a	455830	30	T	ABOUT	40	B K S V 1 4
+456.048	0.110	flash_nontarget	n/a	456048	30	T	ABOUT	40	C G Y 2 7 9
+456.267	0.109	flash_target	n/a	456267	30	T	ABOUT	40	H O R T 3 6
+456.486	0.109	flash_nontarget	n/a	456486	30	T	ABOUT	40	D I M P Z 8
+456.705	0.109	flash_nontarget	n/a	456705	30	T	ABOUT	40	A E L N W 5
+456.923	0.110	flash_nontarget	n/a	456923	30	T	ABOUT	40	F J Q U X _
+457.164	3.950	random_break	n/a	457164	30	T	ABOUT	n/a	n/a
+461.114	1.100	target_cue	31	461114	31	P	PRIZE	n/a	n/a
+462.214	5.049	blank_screen	n/a	462214	31	P	PRIZE	n/a	n/a
+467.263	0.136	sequence_start	31	467263	31	P	PRIZE	2	n/a
+467.399	0.111	flash_nontarget	n/a	467399	31	P	PRIZE	2	E Y 1 3 6 _
+467.619	0.109	flash_nontarget	n/a	467619	31	P	PRIZE	2	A C J M O 4
+467.838	0.109	flash_nontarget	n/a	467838	31	P	PRIZE	2	H L Q T V X
+468.057	0.110	flash_target	n/a	468057	31	P	PRIZE	2	B D I P R Z
+468.276	0.110	flash_nontarget	n/a	468276	31	P	PRIZE	2	G K N S 5 8
+468.495	0.109	flash_nontarget	n/a	468495	31	P	PRIZE	2	F U W 2 7 9
+468.824	0.110	flash_nontarget	n/a	468824	31	P	PRIZE	2	C K S 3 6 _
+469.043	0.109	flash_nontarget	n/a	469043	31	P	PRIZE	2	A E T W Y 2
+469.262	0.109	flash_target	n/a	469262	31	P	PRIZE	2	G I P Z 5 7
+469.481	0.109	flash_nontarget	n/a	469481	31	P	PRIZE	2	L N Q U X 8
+469.700	0.109	flash_nontarget	n/a	469700	31	P	PRIZE	2	B F J V 4 9
+469.919	0.109	flash_nontarget	n/a	469919	31	P	PRIZE	2	D H M O R 1
+470.247	0.109	flash_target	n/a	470247	31	P	PRIZE	2	G P R T Y 9
+470.466	0.109	flash_nontarget	n/a	470466	31	P	PRIZE	2	A C E L Q 4
+470.685	0.109	flash_nontarget	n/a	470685	31	P	PRIZE	2	B K N V 1 6
+470.904	0.109	flash_nontarget	n/a	470904	31	P	PRIZE	2	D F X Z 2 7
+471.123	0.109	flash_nontarget	n/a	471123	31	P	PRIZE	2	I S U W 5 _
+471.342	0.110	flash_nontarget	n/a	471342	31	P	PRIZE	2	H J M O 3 8
+471.580	3.867	random_break	n/a	471580	31	P	PRIZE	n/a	n/a
+475.447	1.100	target_cue	32	475447	32	R	PRIZE	n/a	n/a
+476.547	5.050	blank_screen	n/a	476547	32	R	PRIZE	n/a	n/a
+481.597	0.136	sequence_start	32	481597	32	R	PRIZE	11	n/a
+481.733	0.111	flash_nontarget	n/a	481733	32	R	PRIZE	11	H L Q S 1 3
+481.954	0.109	flash_nontarget	n/a	481954	32	R	PRIZE	11	B E I U Z 8
+482.173	0.109	flash_nontarget	n/a	482173	32	R	PRIZE	11	C F K V X 7
+482.392	0.111	flash_nontarget	n/a	482392	32	R	PRIZE	11	M O T Y 4 9
+482.613	0.111	flash_nontarget	n/a	482613	32	R	PRIZE	11	A J N W 2 6
+482.834	0.110	flash_target	n/a	482834	32	R	PRIZE	11	D G P R 5 _
+483.165	0.110	flash_nontarget	n/a	483165	32	R	PRIZE	11	H P S Z 4 5
+483.385	0.111	flash_nontarget	n/a	483385	32	R	PRIZE	11	J L U X 3 _
+483.606	0.110	flash_nontarget	n/a	483606	32	R	PRIZE	11	B E I M 6 8
+483.826	0.110	flash_nontarget	n/a	483826	32	R	PRIZE	11	C G K O T 1
+484.046	0.110	flash_nontarget	n/a	484046	32	R	PRIZE	11	F Q V Y 7 9
+484.266	0.111	flash_target	n/a	484266	32	R	PRIZE	11	A D N R W 2
+484.596	0.110	flash_nontarget	n/a	484596	32	R	PRIZE	11	B D Q S V _
+484.815	0.109	flash_target	n/a	484815	32	R	PRIZE	11	A M R 2 5 9
+485.033	0.110	flash_nontarget	n/a	485033	32	R	PRIZE	11	F J N W 4 8
+485.252	0.110	flash_nontarget	n/a	485252	32	R	PRIZE	11	C E H P Y 1
+485.472	0.109	flash_nontarget	n/a	485472	32	R	PRIZE	11	I K U Z 3 7
+485.691	0.109	flash_nontarget	n/a	485691	32	R	PRIZE	11	G L O T X 6
+485.930	3.967	random_break	n/a	485930	32	R	PRIZE	n/a	n/a
+489.897	1.100	target_cue	33	489897	33	I	PRIZE	n/a	n/a
+490.997	5.050	blank_screen	n/a	490997	33	I	PRIZE	n/a	n/a
+496.047	0.135	sequence_start	33	496047	33	I	PRIZE	22	n/a
+496.182	0.110	flash_nontarget	n/a	496182	33	I	PRIZE	22	D L N Q X 8
+496.401	0.110	flash_nontarget	n/a	496401	33	I	PRIZE	22	J M O 3 6 _
+496.620	0.110	flash_target	n/a	496620	33	I	PRIZE	22	E I R V Z 9
+496.839	0.109	flash_nontarget	n/a	496839	33	I	PRIZE	22	A H S U 4 7
+497.058	0.110	flash_nontarget	n/a	497058	33	I	PRIZE	22	C G P T 1 5
+497.277	0.110	flash_nontarget	n/a	497277	33	I	PRIZE	22	B F K W Y 2
+497.606	0.110	flash_nontarget	n/a	497606	33	I	PRIZE	22	B M R T 3 _
+497.825	0.110	flash_nontarget	n/a	497825	33	I	PRIZE	22	D G W Z 4 8
+498.044	0.110	flash_nontarget	n/a	498044	33	I	PRIZE	22	C E H X 2 5
+498.263	0.110	flash_nontarget	n/a	498263	33	I	PRIZE	22	A K P S U 6
+498.482	0.110	flash_nontarget	n/a	498482	33	I	PRIZE	22	J L O Y 7 9
+498.701	0.110	flash_target	n/a	498701	33	I	PRIZE	22	F I N Q V 1
+499.030	0.110	flash_nontarget	n/a	499030	33	I	PRIZE	22	E G R 3 6 8
+499.249	0.110	flash_nontarget	n/a	499249	33	I	PRIZE	22	A L M T Y _
+499.469	0.109	flash_nontarget	n/a	499469	33	I	PRIZE	22	H K Z 2 4 5
+499.688	0.110	flash_target	n/a	499688	33	I	PRIZE	22	B I N U W 7
+499.907	0.109	flash_nontarget	n/a	499907	33	I	PRIZE	22	C J O Q V X
+500.126	0.109	flash_nontarget	n/a	500126	33	I	PRIZE	22	D F P S 1 9
+500.363	3.433	random_break	n/a	500363	33	I	PRIZE	n/a	n/a
+503.796	1.100	target_cue	34	503796	34	Z	PRIZE	n/a	n/a
+504.896	5.050	blank_screen	n/a	504896	34	Z	PRIZE	n/a	n/a
+509.946	0.136	sequence_start	34	509946	34	Z	PRIZE	32	n/a
+510.082	0.110	flash_nontarget	n/a	510082	34	Z	PRIZE	32	G K O Y 3 7
+510.301	0.111	flash_nontarget	n/a	510301	34	Z	PRIZE	32	I L N Q X 2
+510.521	0.110	flash_nontarget	n/a	510521	34	Z	PRIZE	32	S U W 6 8 _
+510.740	0.110	flash_nontarget	n/a	510740	34	Z	PRIZE	32	C H P T 1 5
+510.959	0.110	flash_nontarget	n/a	510959	34	Z	PRIZE	32	A E J M V 9
+511.178	0.110	flash_target	n/a	511178	34	Z	PRIZE	32	B D F R Z 4
+511.506	0.110	flash_nontarget	n/a	511506	34	Z	PRIZE	32	E I S 1 4 9
+511.725	0.110	flash_nontarget	n/a	511725	34	Z	PRIZE	32	C L Q U 2 6
+511.944	0.110	flash_target	n/a	511944	34	Z	PRIZE	32	D G K V Z 7
+512.164	0.109	flash_nontarget	n/a	512164	34	Z	PRIZE	32	A F N X 3 5
+512.383	0.109	flash_nontarget	n/a	512383	34	Z	PRIZE	32	H M P T W _
+512.602	0.109	flash_nontarget	n/a	512602	34	Z	PRIZE	32	B J O R Y 8
+512.931	0.109	flash_nontarget	n/a	512931	34	Z	PRIZE	32	B N P R S W
+513.150	0.109	flash_nontarget	n/a	513150	34	Z	PRIZE	32	D I K V 4 5
+513.368	0.110	flash_nontarget	n/a	513368	34	Z	PRIZE	32	C E L M O Q
+513.587	0.110	flash_nontarget	n/a	513587	34	Z	PRIZE	32	A F H X 1 _
+513.806	0.110	flash_target	n/a	513806	34	Z	PRIZE	32	J U Z 2 7 9
+514.025	0.110	flash_nontarget	n/a	514025	34	Z	PRIZE	32	G T Y 3 6 8
+514.263	3.100	random_break	n/a	514263	34	Z	PRIZE	n/a	n/a
+517.363	1.100	target_cue	35	517363	35	E	PRIZE	n/a	n/a
+518.463	5.050	blank_screen	n/a	518463	35	E	PRIZE	n/a	n/a
+523.513	0.135	sequence_start	35	523513	35	E	PRIZE	9	n/a
+523.648	0.110	flash_target	n/a	523648	35	E	PRIZE	9	C E P R 1 _
+523.867	0.109	flash_nontarget	n/a	523867	35	E	PRIZE	9	J O V Z 5 9
+524.086	0.110	flash_nontarget	n/a	524086	35	E	PRIZE	9	G N S X 2 7
+524.305	0.110	flash_nontarget	n/a	524305	35	E	PRIZE	9	A H L Q 4 6
+524.525	0.109	flash_nontarget	n/a	524525	35	E	PRIZE	9	B F U W Y 8
+524.744	0.110	flash_nontarget	n/a	524744	35	E	PRIZE	9	D I K M T 3
+525.073	0.110	flash_nontarget	n/a	525073	35	E	PRIZE	9	A F K Z 3 8
+525.292	0.110	flash_nontarget	n/a	525292	35	E	PRIZE	9	C M U W Y 4
+525.512	0.109	flash_nontarget	n/a	525512	35	E	PRIZE	9	G J N S V 1
+525.731	0.109	flash_nontarget	n/a	525731	35	E	PRIZE	9	B D I L 6 _
+525.950	0.109	flash_target	n/a	525950	35	E	PRIZE	9	E H P R T 2
+526.169	0.109	flash_nontarget	n/a	526169	35	E	PRIZE	9	O Q X 5 7 9
+526.497	0.109	flash_nontarget	n/a	526497	35	E	PRIZE	9	D H L Y 1 3
+526.715	0.110	flash_nontarget	n/a	526715	35	E	PRIZE	9	C G J W 4 7
+526.934	0.109	flash_nontarget	n/a	526934	35	E	PRIZE	9	A I P S 2 9
+527.153	0.110	flash_target	n/a	527153	35	E	PRIZE	9	E M O Q T 6
+527.372	0.109	flash_nontarget	n/a	527372	35	E	PRIZE	9	K N U X Z _
+527.590	0.110	flash_nontarget	n/a	527590	35	E	PRIZE	9	B F R V 5 8
+527.829	3.750	random_break	n/a	527829	35	E	PRIZE	n/a	n/a
+531.579	1.100	target_cue	36	531579	36	E	ENJOY	n/a	n/a
+532.679	5.050	blank_screen	n/a	532679	36	E	ENJOY	n/a	n/a
+537.729	0.135	sequence_start	36	537729	36	E	ENJOY	26	n/a
+537.864	0.111	flash_nontarget	n/a	537864	36	E	ENJOY	26	N P R 5 7 9
+538.084	0.111	flash_nontarget	n/a	538084	36	E	ENJOY	26	H Q T 1 3 6
+538.305	0.110	flash_nontarget	n/a	538305	36	E	ENJOY	26	B D F I K M
+538.525	0.110	flash_target	n/a	538525	36	E	ENJOY	26	A E O S X 2
+538.744	0.110	flash_nontarget	n/a	538744	36	E	ENJOY	26	L U W Z 8 _
+538.963	0.110	flash_nontarget	n/a	538963	36	E	ENJOY	26	C G J V Y 4
+539.291	0.110	flash_target	n/a	539291	36	E	ENJOY	26	E H J U Z _
+539.510	0.109	flash_nontarget	n/a	539510	36	E	ENJOY	26	A D L S X 7
+539.729	0.109	flash_nontarget	n/a	539729	36	E	ENJOY	26	P R T W 2 9
+539.948	0.109	flash_nontarget	n/a	539948	36	E	ENJOY	26	B F G V 3 5
+540.166	0.109	flash_nontarget	n/a	540166	36	E	ENJOY	26	C M O Q Y 8
+540.385	0.109	flash_nontarget	n/a	540385	36	E	ENJOY	26	I K N 1 4 6
+540.713	0.110	flash_target	n/a	540713	36	E	ENJOY	26	B E T V X 1
+540.932	0.110	flash_nontarget	n/a	540932	36	E	ENJOY	26	G O 4 5 7 9
+541.151	0.110	flash_nontarget	n/a	541151	36	E	ENJOY	26	H J L Q S 6
+541.370	0.109	flash_nontarget	n/a	541370	36	E	ENJOY	26	A C K P 2 _
+541.589	0.109	flash_nontarget	n/a	541589	36	E	ENJOY	26	I M R U Y 3
+541.808	0.109	flash_nontarget	n/a	541808	36	E	ENJOY	26	D F N W Z 8
+542.046	4.183	random_break	n/a	542046	36	E	ENJOY	n/a	n/a
+546.229	1.100	target_cue	37	546229	37	N	ENJOY	n/a	n/a
+547.329	5.050	blank_screen	n/a	547329	37	N	ENJOY	n/a	n/a
+552.379	0.137	sequence_start	37	552379	37	N	ENJOY	31	n/a
+552.516	0.111	flash_nontarget	n/a	552516	37	N	ENJOY	31	H K M R V 8
+552.737	0.110	flash_nontarget	n/a	552737	37	N	ENJOY	31	I L X Z 2 _
+552.956	0.109	flash_nontarget	n/a	552956	37	N	ENJOY	31	B E G J S 5
+553.175	0.110	flash_nontarget	n/a	553175	37	N	ENJOY	31	A O T W 1 4
+553.395	0.110	flash_nontarget	n/a	553395	37	N	ENJOY	31	C Q U Y 3 7
+553.615	0.110	flash_target	n/a	553615	37	N	ENJOY	31	D F N P 6 9
+553.946	0.109	flash_nontarget	n/a	553946	37	N	ENJOY	31	B G I Q 3 7
+554.165	0.109	flash_nontarget	n/a	554165	37	N	ENJOY	31	A W Z 2 4 9
+554.383	0.110	flash_target	n/a	554383	37	N	ENJOY	31	L N S V 1 _
+554.602	0.110	flash_nontarget	n/a	554602	37	N	ENJOY	31	C E J T X Y
+554.822	0.110	flash_nontarget	n/a	554822	37	N	ENJOY	31	D F P U 6 8
+555.042	0.110	flash_nontarget	n/a	555042	37	N	ENJOY	31	H K M O R 5
+555.372	0.110	flash_nontarget	n/a	555372	37	N	ENJOY	31	A L W 1 4 9
+555.591	0.109	flash_nontarget	n/a	555591	37	N	ENJOY	31	B K M O V X
+555.809	0.110	flash_nontarget	n/a	555809	37	N	ENJOY	31	D G P U Y 7
+556.028	0.110	flash_nontarget	n/a	556028	37	N	ENJOY	31	F I Q T 2 5
+556.247	0.109	flash_target	n/a	556247	37	N	ENJOY	31	C N R S Z 8
+556.466	0.110	flash_nontarget	n/a	556466	37	N	ENJOY	31	E H J 3 6 _
+556.695	4.184	random_break	n/a	556695	37	N	ENJOY	n/a	n/a
+560.879	1.100	target_cue	38	560879	38	J	ENJOY	n/a	n/a
+561.979	5.050	blank_screen	n/a	561979	38	J	ENJOY	n/a	n/a
+567.029	0.135	sequence_start	38	567029	38	J	ENJOY	15	n/a
+567.164	0.109	flash_nontarget	n/a	567164	38	J	ENJOY	15	F H U X 3 6
+567.383	0.109	flash_nontarget	n/a	567383	38	J	ENJOY	15	D I Q T 2 7
+567.602	0.109	flash_target	n/a	567602	38	J	ENJOY	15	C E J M V 4
+567.821	0.109	flash_nontarget	n/a	567821	38	J	ENJOY	15	G R W Y 1 _
+568.039	0.109	flash_nontarget	n/a	568039	38	J	ENJOY	15	B K O S Z 9
+568.258	0.110	flash_nontarget	n/a	568258	38	J	ENJOY	15	A L N P 5 8
+568.586	0.110	flash_nontarget	n/a	568586	38	J	ENJOY	15	A I M X Y 7
+568.805	0.110	flash_target	n/a	568805	38	J	ENJOY	15	C H J L O T
+569.025	0.109	flash_nontarget	n/a	569025	38	J	ENJOY	15	N P R S U 4
+569.244	0.109	flash_nontarget	n/a	569244	38	J	ENJOY	15	E V 1 3 6 8
+569.463	0.109	flash_nontarget	n/a	569463	38	J	ENJOY	15	B G Q Z 2 _
+569.682	0.109	flash_nontarget	n/a	569682	38	J	ENJOY	15	D F K W 5 9
+570.010	0.109	flash_nontarget	n/a	570010	38	J	ENJOY	15	E L P S 2 5
+570.229	0.110	flash_nontarget	n/a	570229	38	J	ENJOY	15	A K M X Y _
+570.448	0.110	flash_nontarget	n/a	570448	38	J	ENJOY	15	H O T V 4 6
+570.667	0.110	flash_nontarget	n/a	570667	38	J	ENJOY	15	C G N U W 8
+570.886	0.110	flash_target	n/a	570886	38	J	ENJOY	15	B F J Q 1 3
+571.105	0.110	flash_nontarget	n/a	571105	38	J	ENJOY	15	D I R Z 7 9
+571.345	3.000	random_break	n/a	571345	38	J	ENJOY	n/a	n/a
+574.345	1.100	target_cue	39	574345	39	O	ENJOY	n/a	n/a
+575.445	5.051	blank_screen	n/a	575445	39	O	ENJOY	n/a	n/a
+580.496	0.135	sequence_start	39	580496	39	O	ENJOY	38	n/a
+580.631	0.109	flash_nontarget	n/a	580631	39	O	ENJOY	38	H M V 4 5 9
+580.850	0.109	flash_target	n/a	580850	39	O	ENJOY	38	O R Z 2 7 _
+581.068	0.110	flash_nontarget	n/a	581068	39	O	ENJOY	38	A E L Q 1 8
+581.287	0.109	flash_nontarget	n/a	581287	39	O	ENJOY	38	F G J N W Y
+581.505	0.110	flash_nontarget	n/a	581505	39	O	ENJOY	38	C K P T X 6
+581.724	0.110	flash_nontarget	n/a	581724	39	O	ENJOY	38	B D I S U 3
+582.052	0.110	flash_target	n/a	582052	39	O	ENJOY	38	M O T V 4 7
+582.271	0.110	flash_nontarget	n/a	582271	39	O	ENJOY	38	H J U W Z 8
+582.490	0.109	flash_nontarget	n/a	582490	39	O	ENJOY	38	I N Q X 1 6
+582.708	0.110	flash_nontarget	n/a	582708	39	O	ENJOY	38	D G R 2 5 _
+582.927	0.109	flash_nontarget	n/a	582927	39	O	ENJOY	38	B E L P S 3
+583.146	0.109	flash_nontarget	n/a	583146	39	O	ENJOY	38	A C F K Y 9
+583.474	0.109	flash_nontarget	n/a	583474	39	O	ENJOY	38	A C H T X 1
+583.693	0.109	flash_nontarget	n/a	583693	39	O	ENJOY	38	G N P S 8 _
+583.912	0.109	flash_nontarget	n/a	583912	39	O	ENJOY	38	E J M R W 4
+584.131	0.109	flash_nontarget	n/a	584131	39	O	ENJOY	38	B K V Z 3 5
+584.350	0.109	flash_nontarget	n/a	584350	39	O	ENJOY	38	D F I Q U 7
+584.568	0.110	flash_target	n/a	584568	39	O	ENJOY	38	L O Y 2 6 9
+584.812	3.967	random_break	n/a	584812	39	O	ENJOY	n/a	n/a
+588.779	1.099	target_cue	40	588779	40	Y	ENJOY	n/a	n/a
+589.878	5.050	blank_screen	n/a	589878	40	Y	ENJOY	n/a	n/a
+594.928	0.137	sequence_start	40	594928	40	Y	ENJOY	21	n/a
+595.065	0.109	flash_nontarget	n/a	595065	40	Y	ENJOY	21	C F N Q Z 2
+595.283	0.110	flash_target	n/a	595283	40	Y	ENJOY	21	L T W Y 1 _
+595.502	0.110	flash_nontarget	n/a	595502	40	Y	ENJOY	21	B D G O V 4
+595.721	0.109	flash_nontarget	n/a	595721	40	Y	ENJOY	21	A E R 5 7 9
+595.940	0.109	flash_nontarget	n/a	595940	40	Y	ENJOY	21	H J M U 3 8
+596.158	0.109	flash_nontarget	n/a	596158	40	Y	ENJOY	21	I K P S X 6
+596.487	0.109	flash_nontarget	n/a	596487	40	Y	ENJOY	21	F I P R 2 4
+596.706	0.109	flash_nontarget	n/a	596706	40	Y	ENJOY	21	B J S W 6 8
+596.924	0.110	flash_target	n/a	596924	40	Y	ENJOY	21	H T V X Y 1
+597.143	0.110	flash_nontarget	n/a	597143	40	Y	ENJOY	21	A K N U 3 5
+597.363	0.110	flash_nontarget	n/a	597363	40	Y	ENJOY	21	D L M Q 7 9
+597.584	0.110	flash_nontarget	n/a	597584	40	Y	ENJOY	21	C E G O Z _
+597.912	0.109	flash_nontarget	n/a	597912	40	Y	ENJOY	21	C H O V Z 7
+598.130	0.109	flash_target	n/a	598130	40	Y	ENJOY	21	E G X Y 3 8
+598.349	0.109	flash_nontarget	n/a	598349	40	Y	ENJOY	21	K N P R W _
+598.567	0.110	flash_nontarget	n/a	598567	40	Y	ENJOY	21	D Q S 1 6 9
+598.786	0.109	flash_nontarget	n/a	598786	40	Y	ENJOY	21	A I L M U 4
+599.005	0.110	flash_nontarget	n/a	599005	40	Y	ENJOY	21	B F J T 2 5
+599.245	3.000	random_break	n/a	599245	40	Y	ENJOY	n/a	n/a
+602.245	1.100	target_cue	n/a	602245	41	J	n/a	n/a	n/a
+603.345	5.050	blank_screen	n/a	603345	41	J	n/a	n/a	n/a
+608.395	0.136	sequence_start	n/a	608395	41	J	n/a	25	n/a
+608.531	0.110	flash_nontarget	n/a	608531	41	J	n/a	25	G I K P Z 3
+608.751	0.110	flash_nontarget	n/a	608751	41	J	n/a	25	C F M U W 4
+608.970	0.109	flash_nontarget	n/a	608970	41	J	n/a	25	E N R S V _
+609.189	0.109	flash_target	n/a	609189	41	J	n/a	25	A H J T Y 8
+609.408	0.109	flash_nontarget	n/a	609408	41	J	n/a	25	L Q X 1 6 9
+609.627	0.110	flash_nontarget	n/a	609627	41	J	n/a	25	B D O 2 5 7
+609.957	0.110	flash_target	n/a	609957	41	J	n/a	25	H J S U W 7
+610.176	0.110	flash_nontarget	n/a	610176	41	J	n/a	25	D G O R Y _
+610.395	0.110	flash_nontarget	n/a	610395	41	J	n/a	25	B F I V X Z
+610.614	0.110	flash_nontarget	n/a	610614	41	J	n/a	25	A K P T 2 5
+610.834	0.109	flash_nontarget	n/a	610834	41	J	n/a	25	E L N 3 6 8
+611.052	0.109	flash_nontarget	n/a	611052	41	J	n/a	25	C M Q 1 4 9
+611.380	0.110	flash_nontarget	n/a	611380	41	J	n/a	25	H K T W 2 4
+611.599	0.110	flash_nontarget	n/a	611599	41	J	n/a	25	B D F I X 9
+611.819	0.109	flash_nontarget	n/a	611819	41	J	n/a	25	G N P R 1 8
+612.038	0.109	flash_nontarget	n/a	612038	41	J	n/a	25	A L Q S U 7
+612.257	0.110	flash_nontarget	n/a	612257	41	J	n/a	25	M V Y 3 6 _
+612.476	0.110	flash_target	n/a	612476	41	J	n/a	25	C E J O Z 5
+612.711	3.217	random_break	n/a	612711	41	J	n/a	n/a	n/a
+615.928	1.100	target_cue	n/a	615928	42	U	n/a	n/a	n/a
+617.028	5.050	blank_screen	n/a	617028	42	U	n/a	n/a	n/a
+622.078	0.135	sequence_start	n/a	622078	42	U	n/a	34	n/a
+622.213	0.110	flash_nontarget	n/a	622213	42	U	n/a	34	M P Y 6 8 _
+622.432	0.110	flash_nontarget	n/a	622432	42	U	n/a	34	B D F N Q V
+622.652	0.109	flash_nontarget	n/a	622652	42	U	n/a	34	A C H K R 2
+622.871	0.109	flash_target	n/a	622871	42	U	n/a	34	G I U X Z 5
+623.090	0.109	flash_nontarget	n/a	623090	42	U	n/a	34	E J O T 3 7
+623.308	0.110	flash_nontarget	n/a	623308	42	U	n/a	34	L S W 1 4 9
+623.637	0.110	flash_nontarget	n/a	623637	42	U	n/a	34	D H M 4 5 8
+623.856	0.110	flash_nontarget	n/a	623856	42	U	n/a	34	A E X Y 2 6
+624.076	0.109	flash_nontarget	n/a	624076	42	U	n/a	34	F J R S 3 7
+624.294	0.110	flash_target	n/a	624294	42	U	n/a	34	B G N P U _
+624.513	0.109	flash_nontarget	n/a	624513	42	U	n/a	34	C K O W Z 9
+624.732	0.109	flash_nontarget	n/a	624732	42	U	n/a	34	I L Q T V 1
+625.060	0.109	flash_nontarget	n/a	625060	42	U	n/a	34	A T V Y 1 3
+625.278	0.110	flash_nontarget	n/a	625278	42	U	n/a	34	C K R W 4 8
+625.497	0.109	flash_nontarget	n/a	625497	42	U	n/a	34	B G I N 6 9
+625.716	0.109	flash_nontarget	n/a	625716	42	U	n/a	34	F J O S 2 _
+625.934	0.109	flash_nontarget	n/a	625934	42	U	n/a	34	D H M Q X Z
+626.153	0.109	flash_target	n/a	626153	42	U	n/a	34	E L P U 5 7
+626.394	3.950	random_break	n/a	626394	42	U	n/a	n/a	n/a
+630.344	1.100	target_cue	n/a	630344	43	N	n/a	n/a	n/a
+631.444	5.083	blank_screen	n/a	631444	43	N	n/a	n/a	n/a
+636.527	0.136	sequence_start	n/a	636527	43	N	n/a	36	n/a
+636.663	0.109	flash_nontarget	n/a	636663	43	N	n/a	36	B V Z 3 5 _
+636.882	0.109	flash_nontarget	n/a	636882	43	N	n/a	36	G K P U 6 9
+637.100	0.109	flash_nontarget	n/a	637100	43	N	n/a	36	D H R T Y 8
+637.319	0.109	flash_nontarget	n/a	637319	43	N	n/a	36	E I L M W 1
+637.538	0.109	flash_target	n/a	637538	43	N	n/a	36	A J N 2 4 7
+637.757	0.110	flash_nontarget	n/a	637757	43	N	n/a	36	C F O Q S X
+638.086	0.110	flash_nontarget	n/a	638086	43	N	n/a	36	C H T 1 6 8
+638.305	0.109	flash_target	n/a	638305	43	N	n/a	36	G I K N R Z
+638.523	0.110	flash_nontarget	n/a	638523	43	N	n/a	36	D L O W Y 7
+638.742	0.109	flash_nontarget	n/a	638742	43	N	n/a	36	B E J Q V 4
+638.961	0.109	flash_nontarget	n/a	638961	43	N	n/a	36	A F P S 2 9
+639.180	0.109	flash_nontarget	n/a	639180	43	N	n/a	36	M U X 3 5 _
+639.508	0.109	flash_target	n/a	639508	43	N	n/a	36	E J N W Y 9
+639.726	0.109	flash_nontarget	n/a	639726	43	N	n/a	36	B L Q S 8 _
+639.945	0.109	flash_nontarget	n/a	639945	43	N	n/a	36	A C H K O 2
+640.163	0.110	flash_nontarget	n/a	640163	43	N	n/a	36	F R T 1 4 5
+640.383	0.109	flash_nontarget	n/a	640383	43	N	n/a	36	D I M P U 6
+640.602	0.109	flash_nontarget	n/a	640602	43	N	n/a	36	G V X Z 3 7
+640.844	2.884	random_break	n/a	640844	43	N	n/a	n/a	n/a
+643.728	1.099	target_cue	n/a	643728	44	8	n/a	n/a	n/a
+644.827	5.051	blank_screen	n/a	644827	44	8	n/a	n/a	n/a
+649.878	0.135	sequence_start	n/a	649878	44	8	n/a	33	n/a
+650.013	0.109	flash_nontarget	n/a	650013	44	8	n/a	33	I K M R U W
+650.232	0.110	flash_target	n/a	650232	44	8	n/a	33	D H P 1 6 8
+650.451	0.110	flash_nontarget	n/a	650451	44	8	n/a	33	E G L Q V 3
+650.670	0.110	flash_nontarget	n/a	650670	44	8	n/a	33	A F J N Y 2
+650.889	0.109	flash_nontarget	n/a	650889	44	8	n/a	33	C O S Z 4 9
+651.107	0.109	flash_nontarget	n/a	651107	44	8	n/a	33	B T X 5 7 _
+651.434	0.110	flash_nontarget	n/a	651434	44	8	n/a	33	E L N P S 2
+651.654	0.109	flash_nontarget	n/a	651654	44	8	n/a	33	D F O 1 5 9
+651.874	0.110	flash_nontarget	n/a	651874	44	8	n/a	33	A J U X Y 3
+652.094	0.111	flash_nontarget	n/a	652094	44	8	n/a	33	C H M W Z 7
+652.315	0.110	flash_nontarget	n/a	652315	44	8	n/a	33	B G I K R _
+652.536	0.110	flash_target	n/a	652536	44	8	n/a	33	Q T V 4 6 8
+652.866	0.111	flash_nontarget	n/a	652866	44	8	n/a	33	C K R S U Z
+653.087	0.109	flash_nontarget	n/a	653087	44	8	n/a	33	I L N P X 7
+653.306	0.109	flash_nontarget	n/a	653306	44	8	n/a	33	A O Q T 2 _
+653.524	0.109	flash_target	n/a	653524	44	8	n/a	33	D Y 1 3 6 8
+653.743	0.109	flash_nontarget	n/a	653743	44	8	n/a	33	B E G J W 4
+653.962	0.109	flash_nontarget	n/a	653962	44	8	n/a	33	F H M V 5 9
+654.194	3.633	random_break	n/a	654194	44	8	n/a	n/a	n/a
+657.827	1.100	target_cue	n/a	657827	45	8	n/a	n/a	n/a
+658.927	5.051	blank_screen	n/a	658927	45	8	n/a	n/a	n/a
+663.978	0.136	sequence_start	n/a	663978	45	8	n/a	27	n/a
+664.114	0.110	flash_nontarget	n/a	664114	45	8	n/a	27	A T V Y 6 9
+664.334	0.110	flash_nontarget	n/a	664334	45	8	n/a	27	G J O X 5 7
+664.553	0.109	flash_nontarget	n/a	664553	45	8	n/a	27	C E H L W 1
+664.772	0.109	flash_target	n/a	664772	45	8	n/a	27	D F S 3 8 _
+664.990	0.110	flash_nontarget	n/a	664990	45	8	n/a	27	I K N P R 4
+665.210	0.111	flash_nontarget	n/a	665210	45	8	n/a	27	B M Q U Z 2
+665.541	0.110	flash_nontarget	n/a	665541	45	8	n/a	27	C G N P S 1
+665.762	0.109	flash_nontarget	n/a	665762	45	8	n/a	27	E L O W 2 6
+665.980	0.110	flash_nontarget	n/a	665980	45	8	n/a	27	D K R T 3 7
+666.199	0.110	flash_target	n/a	666199	45	8	n/a	27	A H M Y 8 _
+666.419	0.110	flash_nontarget	n/a	666419	45	8	n/a	27	B F I Q U 4
+666.638	0.110	flash_nontarget	n/a	666638	45	8	n/a	27	J V X Z 5 9
+666.967	0.110	flash_nontarget	n/a	666967	45	8	n/a	27	C F K S X 5
+667.186	0.110	flash_target	n/a	667186	45	8	n/a	27	J O W Y 8 _
+667.406	0.110	flash_nontarget	n/a	667406	45	8	n/a	27	E I M Z 3 7
+667.626	0.110	flash_nontarget	n/a	667626	45	8	n/a	27	B L Q V 1 9
+667.845	0.110	flash_nontarget	n/a	667845	45	8	n/a	27	G N R U 2 6
+668.065	0.109	flash_nontarget	n/a	668065	45	8	n/a	27	A D H P T 4
+668.294	4.183	random_break	n/a	668294	45	8	n/a	n/a	n/a
+672.477	1.100	target_cue	n/a	672477	46	E	n/a	n/a	n/a
+673.577	5.050	blank_screen	n/a	673577	46	E	n/a	n/a	n/a
+678.627	0.136	sequence_start	n/a	678627	46	E	n/a	20	n/a
+678.763	0.110	flash_nontarget	n/a	678763	46	E	n/a	20	A C K N 3 7
+678.982	0.110	flash_nontarget	n/a	678982	46	E	n/a	20	B D F G I Y
+679.202	0.109	flash_nontarget	n/a	679202	46	E	n/a	20	H M P T X 1
+679.421	0.109	flash_target	n/a	679421	46	E	n/a	20	E J Q V Z _
+679.640	0.109	flash_nontarget	n/a	679640	46	E	n/a	20	L O S 4 5 8
+679.859	0.110	flash_nontarget	n/a	679859	46	E	n/a	20	R U W 2 6 9
+680.187	0.110	flash_nontarget	n/a	680187	46	E	n/a	20	K O W 5 7 9
+680.407	0.109	flash_nontarget	n/a	680407	46	E	n/a	20	A C M Q 4 6
+680.626	0.110	flash_nontarget	n/a	680626	46	E	n/a	20	D H T V X 3
+680.845	0.110	flash_nontarget	n/a	680845	46	E	n/a	20	B L P S 1 8
+681.064	0.109	flash_nontarget	n/a	681064	46	E	n/a	20	F J U Z 2 _
+681.282	0.111	flash_target	n/a	681282	46	E	n/a	20	E G I N R Y
+681.613	0.110	flash_nontarget	n/a	681613	46	E	n/a	20	C K U Z 3 _
+681.834	0.110	flash_nontarget	n/a	681834	46	E	n/a	20	G I W 1 5 9
+682.054	0.110	flash_nontarget	n/a	682054	46	E	n/a	20	J O R V Y 4
+682.273	0.110	flash_nontarget	n/a	682273	46	E	n/a	20	B L N Q S 2
+682.492	0.109	flash_target	n/a	682492	46	E	n/a	20	E H M T 6 8
+682.711	0.110	flash_nontarget	n/a	682711	46	E	n/a	20	A D F P X 7
+682.944	3.950	random_break	n/a	682944	46	E	n/a	n/a	n/a
+686.894	1.100	target_cue	n/a	686894	47	X	n/a	n/a	n/a
+687.994	5.050	blank_screen	n/a	687994	47	X	n/a	n/a	n/a
+693.044	0.135	sequence_start	n/a	693044	47	X	n/a	19	n/a
+693.179	0.110	flash_nontarget	n/a	693179	47	X	n/a	19	P U Z 2 4 5
+693.399	0.110	flash_nontarget	n/a	693399	47	X	n/a	19	H K R Y 1 3
+693.619	0.110	flash_nontarget	n/a	693619	47	X	n/a	19	F I N Q V 7
+693.840	0.110	flash_nontarget	n/a	693840	47	X	n/a	19	C E J M T 8
+694.060	0.109	flash_target	n/a	694060	47	X	n/a	19	B G L O X _
+694.278	0.109	flash_nontarget	n/a	694278	47	X	n/a	19	A D S W 6 9
+694.606	0.110	flash_nontarget	n/a	694606	47	X	n/a	19	D G N S 3 6
+694.825	0.109	flash_nontarget	n/a	694825	47	X	n/a	19	O R T 4 5 8
+695.044	0.109	flash_target	n/a	695044	47	X	n/a	19	B L P X 1 9
+695.262	0.110	flash_nontarget	n/a	695262	47	X	n/a	19	H J Q U Z 2
+695.481	0.110	flash_nontarget	n/a	695481	47	X	n/a	19	E I M V Y 7
+695.700	0.109	flash_nontarget	n/a	695700	47	X	n/a	19	A C F K W _
+696.028	0.109	flash_nontarget	n/a	696028	47	X	n/a	19	C F K N U Y
+696.247	0.109	flash_target	n/a	696247	47	X	n/a	19	B D Q X Z 3
+696.465	0.109	flash_nontarget	n/a	696465	47	X	n/a	19	A E P S 1 9
+696.684	0.109	flash_nontarget	n/a	696684	47	X	n/a	19	I L M W 4 6
+696.903	0.109	flash_nontarget	n/a	696903	47	X	n/a	19	H O T 2 5 7
+697.121	0.110	flash_nontarget	n/a	697121	47	X	n/a	19	G J R V 8 _
+697.360	4.183	random_break	n/a	697360	47	X	n/a	n/a	n/a
+701.543	1.100	target_cue	n/a	701543	48	A	n/a	n/a	n/a
+702.643	5.050	blank_screen	n/a	702643	48	A	n/a	n/a	n/a
+707.693	0.136	sequence_start	n/a	707693	48	A	n/a	18	n/a
+707.829	0.110	flash_nontarget	n/a	707829	48	A	n/a	18	C F S 5 7 9
+708.049	0.110	flash_nontarget	n/a	708049	48	A	n/a	18	E J N U 3 8
+708.268	0.109	flash_target	n/a	708268	48	A	n/a	18	A L M W 6 _
+708.486	0.109	flash_nontarget	n/a	708486	48	A	n/a	18	D G O R T V
+708.705	0.109	flash_nontarget	n/a	708705	48	A	n/a	18	B I Q X Y 1
+708.924	0.109	flash_nontarget	n/a	708924	48	A	n/a	18	H K P Z 2 4
+709.253	0.110	flash_nontarget	n/a	709253	48	A	n/a	18	C H K P R 5
+709.472	0.110	flash_target	n/a	709472	48	A	n/a	18	A J M W 6 8
+709.691	0.110	flash_nontarget	n/a	709691	48	A	n/a	18	N S Z 2 4 7
+709.911	0.110	flash_nontarget	n/a	709911	48	A	n/a	18	E L Q U Y _
+710.131	0.111	flash_nontarget	n/a	710131	48	A	n/a	18	F G O X 1 9
+710.351	0.110	flash_nontarget	n/a	710351	48	A	n/a	18	B D I T V 3
+710.679	0.110	flash_nontarget	n/a	710679	48	A	n/a	18	L T V 4 6 9
+710.899	0.110	flash_nontarget	n/a	710899	48	A	n/a	18	E G N Q S 7
+711.119	0.109	flash_nontarget	n/a	711119	48	A	n/a	18	F U W Z 2 5
+711.338	0.109	flash_nontarget	n/a	711338	48	A	n/a	18	C H K 1 8 _
+711.557	0.110	flash_target	n/a	711557	48	A	n/a	18	A D I P X Y
+711.777	0.110	flash_nontarget	n/a	711777	48	A	n/a	18	B J M O R 3
+712.010	4.066	random_break	n/a	712010	48	A	n/a	n/a	n/a
+716.076	1.100	target_cue	n/a	716076	49	C	n/a	n/a	n/a
+717.176	5.050	blank_screen	n/a	717176	49	C	n/a	n/a	n/a
+722.226	0.135	sequence_start	n/a	722226	49	C	n/a	5	n/a
+722.361	0.110	flash_target	n/a	722361	49	C	n/a	5	C O T 3 7 _
+722.580	0.110	flash_nontarget	n/a	722580	49	C	n/a	5	F R V Y 6 9
+722.800	0.110	flash_nontarget	n/a	722800	49	C	n/a	5	A E J W 2 5
+723.019	0.110	flash_nontarget	n/a	723019	49	C	n/a	5	I L Q S U 8
+723.238	0.110	flash_nontarget	n/a	723238	49	C	n/a	5	D H M P X Z
+723.457	0.110	flash_nontarget	n/a	723457	49	C	n/a	5	B G K N 1 4
+723.785	0.110	flash_nontarget	n/a	723785	49	C	n/a	5	E G P T 6 9
+724.004	0.110	flash_nontarget	n/a	724004	49	C	n/a	5	D I Z 2 4 7
+724.223	0.109	flash_target	n/a	724223	49	C	n/a	5	C R S U W 5
+724.442	0.109	flash_nontarget	n/a	724442	49	C	n/a	5	F H O Q V 1
+724.661	0.109	flash_nontarget	n/a	724661	49	C	n/a	5	A J L N X 3
+724.879	0.109	flash_nontarget	n/a	724879	49	C	n/a	5	B K M Y 8 _
+725.207	0.110	flash_nontarget	n/a	725207	49	C	n/a	5	A K M O 7 _
+725.426	0.110	flash_nontarget	n/a	725426	49	C	n/a	5	B D Y 1 3 8
+725.645	0.110	flash_nontarget	n/a	725645	49	C	n/a	5	G P T 2 4 5
+725.865	0.109	flash_nontarget	n/a	725865	49	C	n/a	5	F H Q V X Z
+726.084	0.109	flash_nontarget	n/a	726084	49	C	n/a	5	I L N S W 9
+726.303	0.109	flash_target	n/a	726303	49	C	n/a	5	C E J R U 6
+726.543	3.850	random_break	n/a	726543	49	C	n/a	n/a	n/a
+730.393	1.100	target_cue	n/a	730393	50	T	n/a	n/a	n/a
+731.493	5.050	blank_screen	n/a	731493	50	T	n/a	n/a	n/a
+736.543	0.135	sequence_start	n/a	736543	50	T	n/a	9	n/a
+736.678	0.110	flash_nontarget	n/a	736678	50	T	n/a	9	C E P R 1 _
+736.897	0.109	flash_nontarget	n/a	736897	50	T	n/a	9	J O V Z 5 9
+737.116	0.109	flash_nontarget	n/a	737116	50	T	n/a	9	G N S X 2 7
+737.335	0.110	flash_nontarget	n/a	737335	50	T	n/a	9	A H L Q 4 6
+737.554	0.109	flash_nontarget	n/a	737554	50	T	n/a	9	B F U W Y 8
+737.773	0.109	flash_target	n/a	737773	50	T	n/a	9	D I K M T 3
+738.101	0.110	flash_nontarget	n/a	738101	50	T	n/a	9	A F K Z 3 8
+738.320	0.109	flash_nontarget	n/a	738320	50	T	n/a	9	C M U W Y 4
+738.538	0.110	flash_nontarget	n/a	738538	50	T	n/a	9	G J N S V 1
+738.757	0.110	flash_nontarget	n/a	738757	50	T	n/a	9	B D I L 6 _
+738.976	0.109	flash_target	n/a	738976	50	T	n/a	9	E H P R T 2
+739.195	0.109	flash_nontarget	n/a	739195	50	T	n/a	9	O Q X 5 7 9
+739.523	0.109	flash_nontarget	n/a	739523	50	T	n/a	9	D H L Y 1 3
+739.742	0.110	flash_nontarget	n/a	739742	50	T	n/a	9	C G J W 4 7
+739.961	0.110	flash_nontarget	n/a	739961	50	T	n/a	9	A I P S 2 9
+740.181	0.110	flash_target	n/a	740181	50	T	n/a	9	E M O Q T 6
+740.400	0.109	flash_nontarget	n/a	740400	50	T	n/a	9	K N U X Z _
+740.619	0.109	flash_nontarget	n/a	740619	50	T	n/a	9	B F R V 5 8
+740.859	3.517	random_break	n/a	740859	50	T	n/a	n/a	n/a
+744.376	72.624	goodbye	n/a	744376	n/a	n/a	n/a	n/a	n/a

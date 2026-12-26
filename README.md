@@ -1,7 +1,7 @@
 # GuttmannFlury2025 — Eye-BCI multimodal dataset: P300 Speller (5-letter) (re-hosted from Synapse, EEG converted to BDF)
 
 ## Overview
-This BIDS `raw` electroencephalography (`EEG`) dataset contains the **1000 Hz `.bdf` scalp EEG subset** (**63** sessions/recordings across all **31** healthy adult participants, **13.73 hours** total header-measured duration, **15000** annotated stimulus/trigger events) for the **five-letter P300 visual speller** paradigm from the Eye-BCI multimodal dataset (Guttmann-Flury, Sheng, & Zhu, 2025, *Scientific Data*).
+This BIDS `raw` electroencephalography (`EEG`) dataset contains the **1000 Hz `.bdf` scalp EEG subset** (**63** sessions/recordings across all **31** healthy adult participants, **13.73 hours** total header-measured duration, **69405** speller events) for the **five-letter P300 visual speller** paradigm from the Eye-BCI multimodal dataset (Guttmann-Flury, Sheng, & Zhu, 2025, *Scientific Data*).
 
 - **Hardware, sampling rate & channels**: Neuroscan Quik-Cap 65-channel + SynAmps2 amplifier sampled at `1000 Hz`. Each recording has `67` channel rows: `64` EEG (`62` scalp electrodes + mastoid `M1`/`M2`), `1` EOG (`HEO`), `1` trigger (`Trig`), and `1` MISC `BDF Annotations` channel sampled at `16 Hz`; the sidecar counts are `EEGChannelCount: 64`, `EOGChannelCount: 1`, `TriggerChannelCount: 1`, and `MiscChannelCount: 1`. The right-mastoid `M1` is the reference and the line frequency is `50 Hz`. Data are stored in 24-bit `.bdf` format (converted from the originating CC0 Neuroscan CSV waveforms on Synapse `10.7303/syn64005218`).
 
@@ -11,6 +11,7 @@ This BIDS `raw` electroencephalography (`EEG`) dataset contains the **1000 Hz `.
 .
 ├── dataset_description.json
 ├── participants.tsv
+├── participants.json
 ├── task-p300speller5l_events.json
 ├── README.md
 ├── CHANGES
@@ -40,6 +41,28 @@ This BIDS `raw` electroencephalography (`EEG`) dataset contains the **1000 Hz `.
 
 There are 31 subject directories and 63 recording directories on disk. The session entries above are a compact representation of those real directories; no additional session or file paths are implied.
 
+## Recording filters
+All 63 BDF headers declare `HP:0.0Hz LP:500.0Hz N:50.0Hz` for the 66 signal channels, so the deposited signals carry a **50 Hz notch filter**. The same values are given in `SoftwareFilters` in every `*_eeg.json`. No filter was applied during the BIDS conversion.
+
+## Events
+Each trial shows a target letter, a blank screen, a flashing sequence of 18 groups of six symbols (3 of the 18 contain the target), and a random break. There are 50 trials per recording.
+
+| `trial_type` | Meaning | Count |
+|---|---|---|
+| `welcome` / `goodbye` | Opening and closing screens | 62 / 63 |
+| `target_cue` | Target letter indicated | 3149 |
+| `blank_screen` | Blank screen after the cue | 3149 |
+| `sequence_start` | Start of the flashing sequence | 3150 |
+| `flash_target` | Highlighted group contains the target | 9447 |
+| `flash_nontarget` | Highlighted group does not contain the target | 47235 |
+| `random_break` | Random-length rest | 3150 |
+
+The columns `trial`, `target_symbol`, `word`, `sequence` and `flashed_symbols` come from the same upstream cue log. The unhighlighted intervals between flashes are not listed as events.
+
+- **Do not use the annotations embedded in the BDF files as labels.** The Zenodo re-host wrote `fixation`, `left_hand`, `right_hand`, `event_3` to `event_40` and `rest` into the `BDF Annotations` channel. These names do not describe the speller task: `left_hand` and `right_hand` are simply trial codes 1 and 2, no hand movement or imagery took place, and the `fixation` and `rest` intervals do not match the logged screens. The BDF files keep them unchanged; use `*_events.tsv` instead. Software that reads BDF annotations (for example MNE-Python) will show them.
+- **Trigger codes**: the `Trig` code is the trial number, normally sent at the target cue and at the sequence start. The deposited channel has codes for trials 1 to 40 only; trials 41 to 50 are taken from the cue log.
+- **Known gaps**: in `sub-08_ses-01` the log starts during trial 1, so that trial has no target cue or flashes. In `sub-03_ses-01` the `Trig` channel holds 41 codes instead of 80 (two for trial 1, one for each later trial up to 40); its cue log is complete. The upstream log gives the target letter but no word for trials 41 to 50, so `word` is `n/a` there.
+
 ## Upstream Source Citation & Rights
 - **Upstream Zenodo title**: GuttmannFlury2025 — Eye-BCI multimodal dataset: P300 Speller (5-letter) (re-hosted from Synapse, EEG converted to BDF)
 - **Upstream creators**: Guttmann-Flury, Eva, Sheng, Xinjun, Zhu, Xiangyang
@@ -49,8 +72,8 @@ There are 31 subject directories and 63 recording directories on disk. The sessi
 - **License**: Creative Commons Zero v1.0 Universal (`CC0-1.0`, full text in `LICENSE`)
 
 ## What Was Converted vs. Omitted
-- **Converted**: All **63** 1000 Hz `.bdf` EEG recordings (`67` channels per BDF) across all **31** participants (`sub-01` through `sub-31`, `ses-01`..`ses-03`, `task-p300speller5l`, `13.73 h`), `*_channels.tsv`, `*_eeg.json`, `*_events.tsv` (`15000` events extracted from the `Trig` channel and the BDF annotation channel), `task-p300speller5l_events.json`, `participants.tsv`, and 4-file regular-Git `derivatives/neuralreport/` QC summary. All 256-byte BDF headers were scrubbed to anonymized BIDS sentinels (`X X X X`, `Startdate X X X X`, `01.01.85`).
-- **Omitted**: Identifiable high-speed (~500 fps) ocular video recordings (`*_phantom.avi`), video pupil XMLs, Tobii CSVs, Excel session sheets, and E-Prime logs (.avi (63 files), .csv (126 files), .txt (63 files), .xlsx (63 files), .xml (63 files)) plus outer `S01.zip`..`S31.zip` containers, which remain available at `10.5281/zenodo.18982867` (https://zenodo.org/records/18982867).
+- **Converted**: All **63** 1000 Hz `.bdf` EEG recordings (`67` channels per BDF) across all **31** participants (`sub-01` through `sub-31`, `ses-01`..`ses-03`, `task-p300speller5l`, `13.73 h`), `*_channels.tsv`, `*_eeg.json`, `*_events.tsv` (`69405` events rebuilt from the `Cues` column of the upstream `P3005L*_sync.csv` files and checked against the `Trig` channel), `task-p300speller5l_events.json`, `participants.tsv`, and 4-file regular-Git `derivatives/neuralreport/` QC summary. All 256-byte BDF headers were scrubbed to anonymized BIDS sentinels (`X X X X`, `Startdate X X X X`, `01.01.85`).
+- **Omitted**: Identifiable high-speed (~500 fps) ocular video recordings (`*_phantom.avi`), video pupil XMLs, Tobii CSVs, Excel session sheets, and E-Prime logs (.avi (63 files), .csv (126 files, of which the 63 sync files were read to build `*_events.tsv`), .json (63 re-host annotation files), .txt (63 files), .xlsx (63 files), .xml (63 files)) plus outer `S01.zip`..`S31.zip` containers, which remain available at `10.5281/zenodo.18982867` (https://zenodo.org/records/18982867).
 
 ## Source
 - **URL**: https://zenodo.org/records/18982867

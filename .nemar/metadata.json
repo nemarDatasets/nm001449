@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "GuttmannFlury2025 — Eye-BCI multimodal dataset: P300 Speller (5-letter) (re-hosted from Synapse, EEG converted to BDF)",
-  "description": "This dataset provides 1000 Hz scalp EEG recordings from 31 healthy adults performing a five-letter visual P300 speller task. It is a subset of the Eye-BCI multimodal dataset, which combines EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms. The data comprise 63 recordings (about 13.73 hours, 15000 annotated events) converted to BDF and organized in BIDS format.",
-  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap (65 channels) and a SynAmps2 amplifier at 1000 Hz. The recording has 64 EEG channels (including mastoids M1/M2), 1 horizontal EOG channel and a trigger channel. M1 served as the reference, and the line frequency was 50 Hz. Events were extracted from the trigger channel and the BDF annotations. Participants gave written consent under Shanghai Jiao Tong University IRB approval.",
+  "description": "This dataset provides 63 scalp EEG recordings (1000 Hz, 64 EEG channels plus EOG and trigger channels) from 31 healthy adults performing a five-letter P300 visual speller task. It is the P300 speller subset of the Eye-BCI multimodal dataset, which combines EEG, eye-tracking and high-speed video for ocular activity analysis across BCI paradigms. The recordings were converted from Neuroscan CSV to BDF and organized in BIDS, with events rebuilt from the upstream cue logs.",
+  "methods_description": "EEG was recorded with a Neuroscan Quik-Cap 65-channel cap and a SynAmps2 amplifier at 1000 Hz, referenced to the right mastoid (M1), with a 50 Hz notch filter. Each recording has 50 trials. In each trial a target letter is cued, followed by a flashing sequence of 18 groups of six symbols, three of which contain the target. Events were rebuilt from the upstream cue logs and checked against the trigger channel.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,10 +27,10 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "eye tracking"
+      "term": "event-related potentials"
     },
     {
-      "term": "ocular activity"
+      "term": "eye tracking"
     },
     {
       "term": "Electroencephalography",
@@ -81,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2843a256e0b8968c3ceae46bed54a5bb9006b9463cd63f3d91daf947dbd390da"
+  "source_hash": "5ddf195051245a6e3126585afb506fb7260d93dc99333661b763f96abc8236fb"
 }

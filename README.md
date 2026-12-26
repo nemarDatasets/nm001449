@@ -60,7 +60,7 @@ Each trial shows a target letter, a blank screen, a flashing sequence of 18 grou
 The columns `trial`, `target_symbol`, `word`, `sequence` and `flashed_symbols` come from the same upstream cue log. The unhighlighted intervals between flashes are not listed as events.
 
 - **Do not use the annotations embedded in the BDF files as labels.** The Zenodo re-host wrote `fixation`, `left_hand`, `right_hand`, `event_3` to `event_40` and `rest` into the `BDF Annotations` channel. These names do not describe the speller task: `left_hand` and `right_hand` are simply trial codes 1 and 2, no hand movement or imagery took place, and the `fixation` and `rest` intervals do not match the logged screens. The BDF files keep them unchanged; use `*_events.tsv` instead. Software that reads BDF annotations (for example MNE-Python) will show them.
-- **Trigger codes**: the `Trig` code is the trial number, normally sent at the target cue and at the sequence start. The deposited channel has codes for trials 1 to 40 only; trials 41 to 50 are taken from the cue log.
+- **Trigger codes** (column `trigger_code`): the `Trig` code is the trial number, not an event type, normally sent at the target cue and at the sequence start. The deposited channel has codes for trials 1 to 40 only; trials 41 to 50 are taken from the cue log.
 - **Known gaps**: in `sub-08_ses-01` the log starts during trial 1, so that trial has no target cue or flashes. In `sub-03_ses-01` the `Trig` channel holds 41 codes instead of 80 (two for trial 1, one for each later trial up to 40); its cue log is complete. The upstream log gives the target letter but no word for trials 41 to 50, so `word` is `n/a` there.
 
 ## Upstream Source Citation & Rights

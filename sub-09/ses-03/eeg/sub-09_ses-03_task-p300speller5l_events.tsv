@@ -1,4 +1,4 @@
-onset	duration	trial_type	value	sample	trial	target_symbol	word	sequence	flashed_symbols
+onset	duration	trial_type	trigger_code	sample	trial	target_symbol	word	sequence	flashed_symbols
 0.404	32.149	welcome	n/a	404	n/a	n/a	n/a	n/a	n/a
 32.553	1.084	target_cue	1	32553	1	A	ABOUT	n/a	n/a
 33.637	5.050	blank_screen	n/a	33637	1	A	ABOUT	n/a	n/a

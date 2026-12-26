@@ -20,7 +20,7 @@
       "goodbye": "Closing screen after the last trial (upstream cue Goodbye)"
     }
   },
-  "value": {
+  "trigger_code": {
     "Description": "Non-zero code on the BDF Trig channel at this sample, which equals the trial number. The deposited Trig channel carries codes for trials 1 to 40 only; n/a where there is no code"
   },
   "sample": {

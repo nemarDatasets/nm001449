@@ -1,3 +1,5 @@
+1.0.4	2026-12-26
+	- Added participants.json, a Source section to README.md, the derivatives/neuralreport annex.largefiles=nothing rule, and removed a local environment path from the NeuralReport summary.
 1.0.3	2026-12-21
 	- Removed internal infrastructure metadata from the NeuralReport summary and bumped the dataset patch version.
 1.0.2	2026-12-21

@@ -49,8 +49,13 @@ There are 31 subject directories and 63 recording directories on disk. The sessi
 - **License**: Creative Commons Zero v1.0 Universal (`CC0-1.0`, full text in `LICENSE`)
 
 ## What Was Converted vs. Omitted
-- **Converted**: All **63** 1000 Hz `.bdf` EEG recordings (`67` channels per BDF) across all **31** participants (`sub-01` through `sub-31`, `ses-01`..`ses-03`, `task-p300speller5l`, `13.73 h`), `*_channels.tsv`, `*_eeg.json`, `*_events.tsv` (`15000` events extracted from `*_annotations.json` / `Trig` channel), `task-p300speller5l_events.json`, `participants.tsv`, and 4-file regular-Git `derivatives/neuralreport/` QC summary. All 256-byte BDF headers were scrubbed to anonymized BIDS sentinels (`X X X X`, `Startdate X X X X`, `01.01.85`).
+- **Converted**: All **63** 1000 Hz `.bdf` EEG recordings (`67` channels per BDF) across all **31** participants (`sub-01` through `sub-31`, `ses-01`..`ses-03`, `task-p300speller5l`, `13.73 h`), `*_channels.tsv`, `*_eeg.json`, `*_events.tsv` (`15000` events extracted from the `Trig` channel and the BDF annotation channel), `task-p300speller5l_events.json`, `participants.tsv`, and 4-file regular-Git `derivatives/neuralreport/` QC summary. All 256-byte BDF headers were scrubbed to anonymized BIDS sentinels (`X X X X`, `Startdate X X X X`, `01.01.85`).
 - **Omitted**: Identifiable high-speed (~500 fps) ocular video recordings (`*_phantom.avi`), video pupil XMLs, Tobii CSVs, Excel session sheets, and E-Prime logs (.avi (63 files), .csv (126 files), .txt (63 files), .xlsx (63 files), .xml (63 files)) plus outer `S01.zip`..`S31.zip` containers, which remain available at `10.5281/zenodo.18982867` (https://zenodo.org/records/18982867).
+
+## Source
+- **URL**: https://zenodo.org/records/18982867
+- **DOI**: 10.5281/zenodo.18982867 (Version 1, upstream Zenodo record)
+- The originating Synapse release is DOI 10.7303/syn64005218.
 
 ## Ethics Approval
 Verbatim from Guttmann-Flury, Sheng, & Zhu (2025, `10.1038/s41597-025-04861-9` / `10.7303/syn64005218`):

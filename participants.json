@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "Anonymized participant identifier (sub-01 to sub-31), one per healthy adult volunteer."
+  }
+}

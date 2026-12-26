@@ -1,3 +1,7 @@
+1.0.7	2026-12-26
+	- Changed status from good to n/a in all 63 channels.tsv files, because no per-recording channel assessment was made, and marked the 11 electrodes that the paper lists as malfunctioning or bridging in a status_description column.
+	- Corrected the M1 and M2 channel descriptions (M1 is the only reference), and explained in README.md why the dataset is labelled raw although the signals carry a 50 Hz notch filter.
+	- Stated in the NeuralReport README that its bad channel fraction covers only flat or non-finite channels.
 1.0.6	2026-12-26
 	- Regenerated derivatives/neuralreport from the current recordings and the rebuilt event tables, and stated in its README what the channel and event counts cover.
 1.0.5	2026-12-26

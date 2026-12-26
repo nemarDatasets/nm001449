@@ -1,68 +1,68 @@
-name	type	units	sampling_frequency	status	description
-Fp1	EEG	uV	1000	good	Scalp EEG electrode (Fp1, Neuroscan Quik-Cap 65-ch)
-Fpz	EEG	uV	1000	good	Scalp EEG electrode (Fpz, Neuroscan Quik-Cap 65-ch)
-Fp2	EEG	uV	1000	good	Scalp EEG electrode (Fp2, Neuroscan Quik-Cap 65-ch)
-AF3	EEG	uV	1000	good	Scalp EEG electrode (AF3, Neuroscan Quik-Cap 65-ch)
-AF4	EEG	uV	1000	good	Scalp EEG electrode (AF4, Neuroscan Quik-Cap 65-ch)
-F7	EEG	uV	1000	good	Scalp EEG electrode (F7, Neuroscan Quik-Cap 65-ch)
-F5	EEG	uV	1000	good	Scalp EEG electrode (F5, Neuroscan Quik-Cap 65-ch)
-F3	EEG	uV	1000	good	Scalp EEG electrode (F3, Neuroscan Quik-Cap 65-ch)
-F1	EEG	uV	1000	good	Scalp EEG electrode (F1, Neuroscan Quik-Cap 65-ch)
-Fz	EEG	uV	1000	good	Scalp EEG electrode (Fz, Neuroscan Quik-Cap 65-ch)
-F2	EEG	uV	1000	good	Scalp EEG electrode (F2, Neuroscan Quik-Cap 65-ch)
-F4	EEG	uV	1000	good	Scalp EEG electrode (F4, Neuroscan Quik-Cap 65-ch)
-F6	EEG	uV	1000	good	Scalp EEG electrode (F6, Neuroscan Quik-Cap 65-ch)
-F8	EEG	uV	1000	good	Scalp EEG electrode (F8, Neuroscan Quik-Cap 65-ch)
-FT7	EEG	uV	1000	good	Scalp EEG electrode (FT7, Neuroscan Quik-Cap 65-ch)
-FC5	EEG	uV	1000	good	Scalp EEG electrode (FC5, Neuroscan Quik-Cap 65-ch)
-FC3	EEG	uV	1000	good	Scalp EEG electrode (FC3, Neuroscan Quik-Cap 65-ch)
-FC1	EEG	uV	1000	good	Scalp EEG electrode (FC1, Neuroscan Quik-Cap 65-ch)
-FCz	EEG	uV	1000	good	Scalp EEG electrode (FCz, Neuroscan Quik-Cap 65-ch)
-FC2	EEG	uV	1000	good	Scalp EEG electrode (FC2, Neuroscan Quik-Cap 65-ch)
-FC4	EEG	uV	1000	good	Scalp EEG electrode (FC4, Neuroscan Quik-Cap 65-ch)
-FC6	EEG	uV	1000	good	Scalp EEG electrode (FC6, Neuroscan Quik-Cap 65-ch)
-FT8	EEG	uV	1000	good	Scalp EEG electrode (FT8, Neuroscan Quik-Cap 65-ch)
-T7	EEG	uV	1000	good	Scalp EEG electrode (T7, Neuroscan Quik-Cap 65-ch)
-C5	EEG	uV	1000	good	Scalp EEG electrode (C5, Neuroscan Quik-Cap 65-ch)
-C3	EEG	uV	1000	good	Scalp EEG electrode (C3, Neuroscan Quik-Cap 65-ch)
-C1	EEG	uV	1000	good	Scalp EEG electrode (C1, Neuroscan Quik-Cap 65-ch)
-Cz	EEG	uV	1000	good	Scalp EEG electrode (Cz, Neuroscan Quik-Cap 65-ch)
-C2	EEG	uV	1000	good	Scalp EEG electrode (C2, Neuroscan Quik-Cap 65-ch)
-C4	EEG	uV	1000	good	Scalp EEG electrode (C4, Neuroscan Quik-Cap 65-ch)
-C6	EEG	uV	1000	good	Scalp EEG electrode (C6, Neuroscan Quik-Cap 65-ch)
-T8	EEG	uV	1000	good	Scalp EEG electrode (T8, Neuroscan Quik-Cap 65-ch)
-TP7	EEG	uV	1000	good	Scalp EEG electrode (TP7, Neuroscan Quik-Cap 65-ch)
-CP5	EEG	uV	1000	good	Scalp EEG electrode (CP5, Neuroscan Quik-Cap 65-ch)
-CP3	EEG	uV	1000	good	Scalp EEG electrode (CP3, Neuroscan Quik-Cap 65-ch)
-CP1	EEG	uV	1000	good	Scalp EEG electrode (CP1, Neuroscan Quik-Cap 65-ch)
-CPz	EEG	uV	1000	good	Scalp EEG electrode (CPz, Neuroscan Quik-Cap 65-ch)
-CP2	EEG	uV	1000	good	Scalp EEG electrode (CP2, Neuroscan Quik-Cap 65-ch)
-CP4	EEG	uV	1000	good	Scalp EEG electrode (CP4, Neuroscan Quik-Cap 65-ch)
-CP6	EEG	uV	1000	good	Scalp EEG electrode (CP6, Neuroscan Quik-Cap 65-ch)
-TP8	EEG	uV	1000	good	Scalp EEG electrode (TP8, Neuroscan Quik-Cap 65-ch)
-P7	EEG	uV	1000	good	Scalp EEG electrode (P7, Neuroscan Quik-Cap 65-ch)
-P5	EEG	uV	1000	good	Scalp EEG electrode (P5, Neuroscan Quik-Cap 65-ch)
-P3	EEG	uV	1000	good	Scalp EEG electrode (P3, Neuroscan Quik-Cap 65-ch)
-P1	EEG	uV	1000	good	Scalp EEG electrode (P1, Neuroscan Quik-Cap 65-ch)
-Pz	EEG	uV	1000	good	Scalp EEG electrode (Pz, Neuroscan Quik-Cap 65-ch)
-P2	EEG	uV	1000	good	Scalp EEG electrode (P2, Neuroscan Quik-Cap 65-ch)
-P4	EEG	uV	1000	good	Scalp EEG electrode (P4, Neuroscan Quik-Cap 65-ch)
-P6	EEG	uV	1000	good	Scalp EEG electrode (P6, Neuroscan Quik-Cap 65-ch)
-P8	EEG	uV	1000	good	Scalp EEG electrode (P8, Neuroscan Quik-Cap 65-ch)
-PO7	EEG	uV	1000	good	Scalp EEG electrode (PO7, Neuroscan Quik-Cap 65-ch)
-PO5	EEG	uV	1000	good	Scalp EEG electrode (PO5, Neuroscan Quik-Cap 65-ch)
-PO3	EEG	uV	1000	good	Scalp EEG electrode (PO3, Neuroscan Quik-Cap 65-ch)
-POz	EEG	uV	1000	good	Scalp EEG electrode (POz, Neuroscan Quik-Cap 65-ch)
-PO4	EEG	uV	1000	good	Scalp EEG electrode (PO4, Neuroscan Quik-Cap 65-ch)
-PO6	EEG	uV	1000	good	Scalp EEG electrode (PO6, Neuroscan Quik-Cap 65-ch)
-PO8	EEG	uV	1000	good	Scalp EEG electrode (PO8, Neuroscan Quik-Cap 65-ch)
-O1	EEG	uV	1000	good	Scalp EEG electrode (O1, Neuroscan Quik-Cap 65-ch)
-Oz	EEG	uV	1000	good	Scalp EEG electrode (Oz, Neuroscan Quik-Cap 65-ch)
-O2	EEG	uV	1000	good	Scalp EEG electrode (O2, Neuroscan Quik-Cap 65-ch)
-CB1	EEG	uV	1000	good	Scalp EEG electrode (CB1, Neuroscan Quik-Cap 65-ch)
-CB2	EEG	uV	1000	good	Scalp EEG electrode (CB2, Neuroscan Quik-Cap 65-ch)
-M1	EEG	uV	1000	good	Mastoid reference/scalp EEG electrode (M1)
-M2	EEG	uV	1000	good	Mastoid reference/scalp EEG electrode (M2)
-HEO	EOG	uV	1000	good	Electrooculography channel (HEO)
-Trig	TRIG	n/a	1000	good	Digital stimulus trigger channel
-BDF Annotations	MISC	n/a	16	good	BDF+ status/annotation channel (16 Hz)
+name	type	units	sampling_frequency	status	description	status_description
+Fp1	EEG	uV	1000	n/a	Scalp EEG electrode (Fp1, Neuroscan Quik-Cap 65-ch)	n/a
+Fpz	EEG	uV	1000	n/a	Scalp EEG electrode (Fpz, Neuroscan Quik-Cap 65-ch)	n/a
+Fp2	EEG	uV	1000	n/a	Scalp EEG electrode (Fp2, Neuroscan Quik-Cap 65-ch)	n/a
+AF3	EEG	uV	1000	n/a	Scalp EEG electrode (AF3, Neuroscan Quik-Cap 65-ch)	n/a
+AF4	EEG	uV	1000	n/a	Scalp EEG electrode (AF4, Neuroscan Quik-Cap 65-ch)	n/a
+F7	EEG	uV	1000	n/a	Scalp EEG electrode (F7, Neuroscan Quik-Cap 65-ch)	n/a
+F5	EEG	uV	1000	n/a	Scalp EEG electrode (F5, Neuroscan Quik-Cap 65-ch)	n/a
+F3	EEG	uV	1000	n/a	Scalp EEG electrode (F3, Neuroscan Quik-Cap 65-ch)	Listed in the source paper as malfunctioning or bridging; affected sessions not given; authors recommend exclusion
+F1	EEG	uV	1000	n/a	Scalp EEG electrode (F1, Neuroscan Quik-Cap 65-ch)	Listed in the source paper as malfunctioning or bridging; affected sessions not given; authors recommend exclusion
+Fz	EEG	uV	1000	n/a	Scalp EEG electrode (Fz, Neuroscan Quik-Cap 65-ch)	n/a
+F2	EEG	uV	1000	n/a	Scalp EEG electrode (F2, Neuroscan Quik-Cap 65-ch)	n/a
+F4	EEG	uV	1000	n/a	Scalp EEG electrode (F4, Neuroscan Quik-Cap 65-ch)	n/a
+F6	EEG	uV	1000	n/a	Scalp EEG electrode (F6, Neuroscan Quik-Cap 65-ch)	n/a
+F8	EEG	uV	1000	n/a	Scalp EEG electrode (F8, Neuroscan Quik-Cap 65-ch)	n/a
+FT7	EEG	uV	1000	n/a	Scalp EEG electrode (FT7, Neuroscan Quik-Cap 65-ch)	n/a
+FC5	EEG	uV	1000	n/a	Scalp EEG electrode (FC5, Neuroscan Quik-Cap 65-ch)	n/a
+FC3	EEG	uV	1000	n/a	Scalp EEG electrode (FC3, Neuroscan Quik-Cap 65-ch)	Listed in the source paper as malfunctioning or bridging; affected sessions not given; authors recommend exclusion
+FC1	EEG	uV	1000	n/a	Scalp EEG electrode (FC1, Neuroscan Quik-Cap 65-ch)	n/a
+FCz	EEG	uV	1000	n/a	Scalp EEG electrode (FCz, Neuroscan Quik-Cap 65-ch)	n/a
+FC2	EEG	uV	1000	n/a	Scalp EEG electrode (FC2, Neuroscan Quik-Cap 65-ch)	n/a
+FC4	EEG	uV	1000	n/a	Scalp EEG electrode (FC4, Neuroscan Quik-Cap 65-ch)	n/a
+FC6	EEG	uV	1000	n/a	Scalp EEG electrode (FC6, Neuroscan Quik-Cap 65-ch)	n/a
+FT8	EEG	uV	1000	n/a	Scalp EEG electrode (FT8, Neuroscan Quik-Cap 65-ch)	n/a
+T7	EEG	uV	1000	n/a	Scalp EEG electrode (T7, Neuroscan Quik-Cap 65-ch)	n/a
+C5	EEG	uV	1000	n/a	Scalp EEG electrode (C5, Neuroscan Quik-Cap 65-ch)	n/a
+C3	EEG	uV	1000	n/a	Scalp EEG electrode (C3, Neuroscan Quik-Cap 65-ch)	n/a
+C1	EEG	uV	1000	n/a	Scalp EEG electrode (C1, Neuroscan Quik-Cap 65-ch)	n/a
+Cz	EEG	uV	1000	n/a	Scalp EEG electrode (Cz, Neuroscan Quik-Cap 65-ch)	n/a
+C2	EEG	uV	1000	n/a	Scalp EEG electrode (C2, Neuroscan Quik-Cap 65-ch)	n/a
+C4	EEG	uV	1000	n/a	Scalp EEG electrode (C4, Neuroscan Quik-Cap 65-ch)	n/a
+C6	EEG	uV	1000	n/a	Scalp EEG electrode (C6, Neuroscan Quik-Cap 65-ch)	n/a
+T8	EEG	uV	1000	n/a	Scalp EEG electrode (T8, Neuroscan Quik-Cap 65-ch)	n/a
+TP7	EEG	uV	1000	n/a	Scalp EEG electrode (TP7, Neuroscan Quik-Cap 65-ch)	n/a
+CP5	EEG	uV	1000	n/a	Scalp EEG electrode (CP5, Neuroscan Quik-Cap 65-ch)	n/a
+CP3	EEG	uV	1000	n/a	Scalp EEG electrode (CP3, Neuroscan Quik-Cap 65-ch)	n/a
+CP1	EEG	uV	1000	n/a	Scalp EEG electrode (CP1, Neuroscan Quik-Cap 65-ch)	n/a
+CPz	EEG	uV	1000	n/a	Scalp EEG electrode (CPz, Neuroscan Quik-Cap 65-ch)	n/a
+CP2	EEG	uV	1000	n/a	Scalp EEG electrode (CP2, Neuroscan Quik-Cap 65-ch)	n/a
+CP4	EEG	uV	1000	n/a	Scalp EEG electrode (CP4, Neuroscan Quik-Cap 65-ch)	n/a
+CP6	EEG	uV	1000	n/a	Scalp EEG electrode (CP6, Neuroscan Quik-Cap 65-ch)	n/a
+TP8	EEG	uV	1000	n/a	Scalp EEG electrode (TP8, Neuroscan Quik-Cap 65-ch)	n/a
+P7	EEG	uV	1000	n/a	Scalp EEG electrode (P7, Neuroscan Quik-Cap 65-ch)	Listed in the source paper as malfunctioning or bridging; affected sessions not given; authors recommend exclusion
+P5	EEG	uV	1000	n/a	Scalp EEG electrode (P5, Neuroscan Quik-Cap 65-ch)	n/a
+P3	EEG	uV	1000	n/a	Scalp EEG electrode (P3, Neuroscan Quik-Cap 65-ch)	n/a
+P1	EEG	uV	1000	n/a	Scalp EEG electrode (P1, Neuroscan Quik-Cap 65-ch)	n/a
+Pz	EEG	uV	1000	n/a	Scalp EEG electrode (Pz, Neuroscan Quik-Cap 65-ch)	n/a
+P2	EEG	uV	1000	n/a	Scalp EEG electrode (P2, Neuroscan Quik-Cap 65-ch)	n/a
+P4	EEG	uV	1000	n/a	Scalp EEG electrode (P4, Neuroscan Quik-Cap 65-ch)	Listed in the source paper as malfunctioning or bridging; affected sessions not given; authors recommend exclusion
+P6	EEG	uV	1000	n/a	Scalp EEG electrode (P6, Neuroscan Quik-Cap 65-ch)	n/a
+P8	EEG	uV	1000	n/a	Scalp EEG electrode (P8, Neuroscan Quik-Cap 65-ch)	Listed in the source paper as malfunctioning or bridging; affected sessions not given; authors recommend exclusion
+PO7	EEG	uV	1000	n/a	Scalp EEG electrode (PO7, Neuroscan Quik-Cap 65-ch)	Listed in the source paper as malfunctioning or bridging; affected sessions not given; authors recommend exclusion
+PO5	EEG	uV	1000	n/a	Scalp EEG electrode (PO5, Neuroscan Quik-Cap 65-ch)	n/a
+PO3	EEG	uV	1000	n/a	Scalp EEG electrode (PO3, Neuroscan Quik-Cap 65-ch)	Listed in the source paper as malfunctioning or bridging; affected sessions not given; authors recommend exclusion
+POz	EEG	uV	1000	n/a	Scalp EEG electrode (POz, Neuroscan Quik-Cap 65-ch)	Listed in the source paper as malfunctioning or bridging; affected sessions not given; authors recommend exclusion
+PO4	EEG	uV	1000	n/a	Scalp EEG electrode (PO4, Neuroscan Quik-Cap 65-ch)	n/a
+PO6	EEG	uV	1000	n/a	Scalp EEG electrode (PO6, Neuroscan Quik-Cap 65-ch)	n/a
+PO8	EEG	uV	1000	n/a	Scalp EEG electrode (PO8, Neuroscan Quik-Cap 65-ch)	n/a
+O1	EEG	uV	1000	n/a	Scalp EEG electrode (O1, Neuroscan Quik-Cap 65-ch)	n/a
+Oz	EEG	uV	1000	n/a	Scalp EEG electrode (Oz, Neuroscan Quik-Cap 65-ch)	Listed in the source paper as malfunctioning or bridging; affected sessions not given; authors recommend exclusion
+O2	EEG	uV	1000	n/a	Scalp EEG electrode (O2, Neuroscan Quik-Cap 65-ch)	Listed in the source paper as malfunctioning or bridging; affected sessions not given; authors recommend exclusion
+CB1	EEG	uV	1000	n/a	Scalp EEG electrode (CB1, Neuroscan Quik-Cap 65-ch)	n/a
+CB2	EEG	uV	1000	n/a	Scalp EEG electrode (CB2, Neuroscan Quik-Cap 65-ch)	n/a
+M1	EEG	uV	1000	n/a	Right mastoid electrode (M1), named by the source paper as the recording reference	n/a
+M2	EEG	uV	1000	n/a	Mastoid electrode (M2), recorded channel, not the reference	n/a
+HEO	EOG	uV	1000	n/a	Electrooculography channel (HEO)	n/a
+Trig	TRIG	n/a	1000	n/a	Digital stimulus trigger channel	n/a
+BDF Annotations	MISC	n/a	16	n/a	BDF+ status/annotation channel (16 Hz)	n/a

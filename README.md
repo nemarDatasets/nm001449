@@ -3,7 +3,7 @@
 ## Overview
 This BIDS `raw` electroencephalography (`EEG`) dataset contains the **1000 Hz `.bdf` scalp EEG subset** (**63** sessions/recordings across all **31** healthy adult participants, **13.73 hours** total header-measured duration, **69405** speller events) for the **five-letter P300 visual speller** paradigm from the Eye-BCI multimodal dataset (Guttmann-Flury, Sheng, & Zhu, 2025, *Scientific Data*).
 
-- **Hardware, sampling rate & channels**: Neuroscan Quik-Cap 65-channel + SynAmps2 amplifier sampled at `1000 Hz`. Each recording has `67` channel rows: `64` EEG (`62` scalp electrodes + mastoid `M1`/`M2`), `1` EOG (`HEO`), `1` trigger (`Trig`), and `1` MISC `BDF Annotations` channel sampled at `16 Hz`; the sidecar counts are `EEGChannelCount: 64`, `EOGChannelCount: 1`, `TriggerChannelCount: 1`, and `MiscChannelCount: 1`. The right-mastoid `M1` is the reference and the line frequency is `50 Hz`. Data are stored in 24-bit `.bdf` format (converted from the originating CC0 Neuroscan CSV waveforms on Synapse `10.7303/syn64005218`).
+- **Hardware, sampling rate & channels**: Neuroscan Quik-Cap 65-channel + SynAmps2 amplifier sampled at `1000 Hz`. Each recording has `67` channel rows: `64` EEG (`62` scalp electrodes + mastoid `M1`/`M2`), `1` EOG (`HEO`), `1` trigger (`Trig`), and `1` MISC `BDF Annotations` channel sampled at `16 Hz`; the sidecar counts are `EEGChannelCount: 64`, `EOGChannelCount: 1`, `TriggerChannelCount: 1`, and `MiscChannelCount: 1`. The right-mastoid `M1` is the only reference; `M2` is a recorded channel and was not used as a reference. The line frequency is `50 Hz`. Data are stored in 24-bit `.bdf` format (converted from the originating CC0 Neuroscan CSV waveforms on Synapse `10.7303/syn64005218`).
 
 ## Directory layout
 
@@ -43,6 +43,13 @@ There are 31 subject directories and 63 recording directories on disk. The sessi
 
 ## Recording filters
 All 63 BDF headers declare `HP:0.0Hz LP:500.0Hz N:50.0Hz` for the 66 signal channels, so the deposited signals carry a **50 Hz notch filter**. The same values are given in `SoftwareFilters` in every `*_eeg.json`. No filter was applied during the BIDS conversion.
+
+The dataset is labelled `raw` because it is the continuous recording as released upstream: the Zenodo record describes only a CSV to BDF format conversion, and neither that record nor the paper describes re-referencing, artifact removal, resampling or epoching of the released EEG. Neither source mentions the notch filter, so it is not known whether it was set during acquisition or applied at export. Treat the signals as already notch-filtered at 50 Hz.
+
+## Channel quality
+No per-recording channel quality assessment was made, so `status` is `n/a` for every row of `*_channels.tsv`. It does not mean that a channel is good.
+
+The paper lists **11 electrodes** "identified as either malfunctioning or exhibiting bridging": `PO3`, `F1`, `POz`, `Oz`, `F3`, `O2`, `P8`, `PO7`, `FC3`, `P7` and `P4`. It does not say which sessions or paradigms were affected, and it recommends "that any channel marked as defective in any session be excluded from the entire analysis". These 11 channels are kept in the BDF files and marked in the `status_description` column of all 63 `*_channels.tsv` files.
 
 ## Events
 Each trial shows a target letter, a blank screen, a flashing sequence of 18 groups of six symbols (3 of the 18 contain the target), and a random break. There are 50 trials per recording.
